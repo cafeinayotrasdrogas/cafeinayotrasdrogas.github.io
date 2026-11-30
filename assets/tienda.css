@@ -147,3 +147,4 @@ form { display: grid; gap: 1rem; }
 .pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.2rem 2rem; border-top: 1px solid var(--linea);
   font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
 .pie .correo { text-transform: none; letter-spacing: .04em; }
+.foto-portada img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
