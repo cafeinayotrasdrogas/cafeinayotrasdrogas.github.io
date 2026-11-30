@@ -1,0 +1,107 @@
+/* Animales · lámina naturalista: papel envejecido, tinta y verde azulado.
+   Composición: franja de marca, concha de nautilo grabada, frase en cursiva,
+   una ficha de herbario con doble filete, banda de hojas y pie. */
+:root {
+  --papel: #efe4cc;
+  --papel-2: #f7efdc;
+  --tinta: #1f2a27;
+  --verde: #163e3c;
+  --oro: #a07a3c;
+  --gris: #6b6656;
+
+  --f-texto: "Cormorant Garamond", "Garamond", "Georgia", serif;
+  --f-rotulo: "Cormorant SC", "Cormorant Garamond", "Georgia", serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    radial-gradient(ellipse 70% 50% at 15% 10%, rgba(160, 122, 60, .10), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 90% 85%, rgba(22, 62, 60, .08), transparent 70%),
+    var(--papel);
+  color: var(--tinta);
+  font-family: var(--f-texto);
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.franja {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between;
+  padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .9rem; letter-spacing: .16em;
+  color: var(--verde);
+  border-bottom: 1px solid var(--verde);
+}
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--oro); }
+.marca b { font-weight: 500; color: var(--oro); }
+.sello { border: 1px solid var(--verde); padding: .05rem .5rem; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3rem; }
+.cabecera { display: grid; justify-items: center; gap: .2rem; text-align: center; }
+.nautilo { width: min(130px, 36vw); height: auto; max-width: 100%; color: var(--oro); margin-bottom: .4rem; }
+.dosis-de { margin: .4rem 0 0; font-family: var(--f-rotulo); font-size: 1rem; letter-spacing: .3em; color: var(--verde); }
+.tema {
+  margin: 0; font-family: var(--f-texto); font-style: italic; font-weight: 600;
+  font-size: clamp(2.4rem, 8vw, 3.3rem); line-height: 1.1; color: var(--verde);
+}
+.rombos { display: flex; align-items: center; gap: .5rem; margin-top: .5rem; }
+.rombos i { width: 46px; height: 1px; background: var(--oro); }
+.rombos i:nth-child(2) { width: 9px; height: 9px; transform: rotate(45deg); }
+
+.dato {
+  position: relative; width: 100%; max-width: 40rem;
+  padding: 2.4rem clamp(1.25rem, 5vw, 3rem) 2.2rem;
+  background: var(--papel-2);
+  border: 1px solid var(--verde);
+  outline: 1px solid var(--oro); outline-offset: -8px;
+  box-shadow: 0 1px 0 rgba(31, 42, 39, .06), 0 12px 30px -18px rgba(31, 42, 39, .35);
+}
+.dato.entra > * { animation: aparece .6s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .14s; }
+@keyframes aparece { from { opacity: .001; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+
+.meta {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem;
+  font-family: var(--f-rotulo); font-size: .88rem; letter-spacing: .12em; color: var(--gris); margin-bottom: 1rem;
+}
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--oro); font-variant-numeric: tabular-nums; }
+.cultura { margin: 0 0 .3rem; font-style: italic; font-size: 1.02rem; color: var(--oro); }
+.dato h2 { margin: 0 0 1rem; font-weight: 600; font-size: clamp(1.6rem, 4.6vw, 2.05rem); line-height: 1.15; color: var(--verde); text-wrap: balance; }
+.texto { display: grid; gap: .8rem; }
+.texto p { margin: 0; max-width: 62ch; }
+.nota { margin-top: 1.4rem; padding: .8rem 1rem; border: 1px dashed var(--oro); background: rgba(160, 122, 60, .07); font-size: 1.08rem; }
+.nota strong { display: block; font-family: var(--f-rotulo); font-weight: 600; font-size: .9rem; letter-spacing: .12em; color: var(--oro); margin-bottom: .15rem; }
+.fuentes { margin-top: 1.6rem; padding-top: 1.1rem; border-top: 1px solid var(--verde); }
+.fuentes h3 { margin: 0 0 .3rem; font-family: var(--f-rotulo); font-weight: 600; font-size: .9rem; letter-spacing: .16em; color: var(--verde); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: 1.02rem; color: var(--gris); }
+.fuentes li::marker { content: "❧  "; color: var(--oro); font-size: .8em; }
+.revision { margin: 1.2rem 0 0; font-family: var(--f-rotulo); font-size: .82rem; letter-spacing: .1em; color: var(--gris); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+.dias button, .copiar {
+  font: inherit; font-family: var(--f-rotulo); font-size: .92rem; letter-spacing: .12em;
+  color: var(--verde); background: transparent; border: 1px solid var(--verde); padding: .45rem 1rem; cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.dias button:hover:not(:disabled), .copiar:hover { background: var(--verde); color: var(--papel-2); }
+.dias button:disabled { opacity: .35; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
+
+.greca {
+  height: 18px;
+  background:
+    radial-gradient(ellipse 5px 2.2px at 50% 50%, var(--verde) 95%, transparent 100%) 0 50% / 22px 18px repeat-x,
+    linear-gradient(var(--oro), var(--oro)) 0 50% / 100% 1px no-repeat;
+  opacity: .75;
+}
+.pie { border-bottom: 0; border-top: 1px solid var(--verde); padding-block: 1rem 1.2rem; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .8rem; }
+.correo { font-family: var(--f-texto); color: var(--oro); letter-spacing: .02em; user-select: all; word-break: break-all; }
+.copiar { padding: .2rem .7rem; font-size: .8rem; }
