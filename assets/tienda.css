@@ -148,3 +148,14 @@ form { display: grid; gap: 1rem; }
   font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
 .pie .correo { text-transform: none; letter-spacing: .04em; }
 .foto-portada img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.tema.activa-ciencia { background: #f3ecdf; color: #3a2c22; box-shadow: inset 0 0 0 1px #b9a892; }
+.tema.activa-ciencia .estado.vivo { color: #c8452f; }
+.tema.activa-ciencia:hover, .tema.activa-ciencia:focus-visible { background: #faf6ee; }
+.mini-ciencia { border-color: #b9a892; }
+.tema.activa-etimologia { background: #1a1816; color: #efe4cf; }
+.tema.activa-etimologia .estado.vivo { color: #d6b26c; }
+.tema.activa-etimologia:hover, .tema.activa-etimologia:focus-visible { background: #24211d; }
+.mini-etimologia { border-color: #5a4c36; }
+.galeria .principal img { aspect-ratio: 4 / 3; }
+.galeria button img { aspect-ratio: 4 / 3; }
+.taza img { aspect-ratio: 4 / 3; }

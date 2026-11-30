@@ -1,0 +1,77 @@
+/* Etimología · negro y oro: ramas y letras de muchos alfabetos.
+   Raíz dorada sobre papel negro, como la ilustración de la taza. */
+:root {
+  --papel: #1a1816; --papel-2: #22201d; --tinta: #efe4cf; --tinta-2: #b9ab92; --tenue: #5a4c36; --cuadro: rgba(214, 178, 108, .03); --rojo: #d6b26c;
+  --f-texto: "EB Garamond", "Garamond", "Georgia", serif;
+  --f-rotulo: "Josefin Sans", "Futura", "Helvetica Neue", sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    linear-gradient(var(--cuadro) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, var(--cuadro) 1px, transparent 1px) 0 0 / 24px 24px,
+    var(--papel);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.15rem; line-height: 1.6;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--rojo); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); padding: .15rem .55rem; letter-spacing: .18em; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3rem; }
+.cabecera { display: grid; justify-items: center; gap: .3rem; text-align: center; }
+.onda { width: min(220px, 60vw); height: auto; overflow: visible; margin-bottom: .6rem; }
+.onda path { fill: none; stroke: var(--tinta-2); stroke-width: 1.4; stroke-linecap: round; }
+.onda path.b { stroke: var(--rojo); stroke-width: 1.1; opacity: .85; }
+.onda path.eje { stroke: var(--tenue); stroke-width: 1; }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--rojo); }
+.tema { margin: 0; font-weight: 400; font-style: italic; font-size: clamp(2rem, 8vw, 3.2rem); line-height: 1.1; text-wrap: balance; }
+.trazo { width: 4rem; height: 2px; margin-top: .6rem; background: var(--rojo); border-radius: 2px; transform: rotate(-2deg); }
+
+.dato { position: relative; width: 100%; max-width: 40rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem; background: var(--papel-2);
+  border: 1px solid var(--tenue); box-shadow: 0 1px 0 var(--tenue), 0 14px 30px -18px rgba(0, 0, 0, .6); }
+.dato::before { content: ""; position: absolute; top: 0; bottom: 0; left: clamp(.5rem, 2.5vw, 1.2rem); width: 1px; background: rgba(214, 178, 108, .25); }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--rojo); }
+.cultura { margin: 1.2rem 0 .2rem; font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo); }
+.dato h2 { margin: .2rem 0 .8rem; font-weight: 600; font-size: clamp(1.45rem, 5vw, 1.85rem); line-height: 1.2; text-wrap: balance; }
+.texto p { margin: 0 0 .9rem; }
+.nota { display: grid; gap: .2rem; margin: 1rem 0; padding: .8rem 1rem; border-left: 2px solid var(--rojo); background: rgba(214, 178, 108, .06); font-size: 1.02rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 400; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo); }
+.fuentes { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes h3 { margin: 0 0 .4rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: .98rem; color: var(--tinta-2); }
+.fuentes li::marker { color: var(--rojo); }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta);
+  background: var(--papel-2); border: 1px solid var(--tenue); padding: .6rem 1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { border-color: var(--tinta); }
+.dias button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
+.copiar { padding: .3rem .6rem; font-size: .62rem; }
+.raiz { width: min(150px, 45vw); height: auto; margin-bottom: .4rem; }
+.raiz path { fill: none; stroke: var(--rojo); stroke-width: 1.4; stroke-linecap: round; }
+.raiz text { fill: var(--rojo); font-family: var(--f-texto); font-size: 14px; font-style: italic; }
+.tema { font-size: clamp(2.4rem, 10vw, 3.8rem); }
+.nota[hidden] { display: none; }

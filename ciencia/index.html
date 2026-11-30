@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ciencia que cambió el mundo · cafeína y otras drogas</title>
+<meta name="description" content="Un descubrimiento científico cada día, con sus fuentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="franja gutter">
+  <a class="marca" href="../">cafeína <b>y otras drogas</b></a>
+  <span class="sello">Web de muestra</span>
+</header>
+
+<main class="escena gutter">
+  <div class="cabecera">
+    <svg class="onda" viewBox="0 0 240 70" aria-hidden="true"><path d="M0 35 C 20 0, 40 0, 60 35 S 100 70, 120 35 S 160 0, 180 35 S 220 70, 240 35"/><path class="b" d="M0 35 C 20 10, 40 10, 60 35 S 100 60, 120 35 S 160 10, 180 35 S 220 60, 240 35"/><path class="eje" d="M0 35 H 236 M 230 31 L 236 35 L 230 39"/></svg>
+    <p class="dosis-de">Un descubrimiento al día</p>
+    <h1 class="tema">Ciencia que cambió el mundo</h1>
+    <div class="trazo" aria-hidden="true"></div>
+  </div>
+
+  <article class="dato" data-dato aria-live="polite">
+    <div class="meta"><time data-fecha></time><span data-numero></span></div>
+    <p class="cultura" data-cultura></p>
+    <h2 data-titulo>Cargando la dosis de hoy…</h2>
+    <div class="texto" data-texto></div>
+    <aside class="nota" data-nota hidden><strong>Matiz</strong><span data-nota-texto></span></aside>
+    <section class="fuentes">
+      <h3>Fuentes</h3>
+      <ul data-fuentes></ul>
+    </section>
+    <p class="revision" data-revision hidden>Dato de muestra · pendiente de cotejo con las fuentes citadas</p>
+  </article>
+
+  <nav class="dias" aria-label="Otros días">
+    <button type="button" id="ant" data-ant>‹ Día anterior</button>
+    <button type="button" id="hoy" data-hoy>Hoy</button>
+    <button type="button" id="sig" data-sig>Día siguiente ›</button>
+  </nav>
+</main>
+
+
+<footer class="franja pie gutter">
+  <p>¿Quieres esta taza? <span class="correo" data-correo>cafeinayotrasdrogas@gmail.com</span>
+    <button type="button" class="copiar" id="copiar" data-copiar>Copiar</button></p>
+  <a href="../">Ver la colección</a>
+</footer>
+
+<script src="datos.js"></script>
+<script src="../assets/dosis.js"></script>
+</body>
+</html>
