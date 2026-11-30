@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mitología · Tazas · cafeína y otras drogas</title>
+<meta name="description" content="Art déco en negro y oro: dioses, grecas, columnas y un Pegaso. La estética es grecorromana, pero los datos viajan por mitologías de todo el mundo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="/assets/tienda.css">
+</head>
+<body>
+<div class="gutter">
+<div class="envoltorio">
+<header class="franja">
+  <a class="marca" href="/">cafeína y otras drogas</a>
+  <nav aria-label="Principal"><ul class="menu"><li><a href="/tazas/" aria-current="page">Tazas</a></li><li><a href="/datos/">Prueba un dato</a></li><li><a href="/encargar/">Encargar</a></li></ul></nav>
+</header>
+<main>
+<p class="migas"><a href="/tazas/">Tazas</a> / Mitología</p>
+<section class="ficha">
+  <div class="galeria">
+    <figure class="principal"><img src="/tazas/mitologia/frente.jpg" alt="Vista frontal" width="1200" height="1000"></figure>
+    <p class="pie-foto">Vista frontal</p>
+    <ul class="miniaturas"><li><button type="button" aria-pressed="true" data-src="/tazas/mitologia/frente.jpg" data-alt="Vista frontal"><img src="/tazas/mitologia/frente.jpg" alt="" loading="lazy"></button></li><li><button type="button" aria-pressed="false" data-src="/tazas/mitologia/qr.jpg" data-alt="Lado del QR"><img src="/tazas/mitologia/qr.jpg" alt="" loading="lazy"></button></li><li><button type="button" aria-pressed="false" data-src="/tazas/mitologia/diseno.jpg" data-alt="Diseño completo, desplegado"><img src="/tazas/mitologia/diseno.jpg" alt="" loading="lazy"></button></li></ul>
+  </div>
+  <div>
+    <p class="rotulo">Art déco negro y oro</p>
+    <h1>Mitología</h1>
+    <p class="frase">«Tu dosis diaria de mitología»</p>
+    <p class="descripcion">Art déco en negro y oro: dioses, grecas, columnas y un Pegaso. La estética es grecorromana, pero los datos viajan por mitologías de todo el mundo.</p>
+    <div class="muestra-dato">
+      <p class="rotulo">Un ejemplo de lo que leerás</p>
+      <p><strong>La caja de Pandora era una tinaja</strong></p>
+      <p><a href="/mitologia/">Ver el dato de hoy →</a></p>
+    </div>
+    <ul class="detalles">
+      <li><span>Taza</span><span>Cerámica blanca, 11 oz (unos 325 ml)</span></li>
+      <li><span>Impresión</span><span>Alrededor de toda la taza</span></li>
+      <li><span>QR</span><span>Lleva a <a href="/mitologia/">cafeinayotrasdrogas.github.io/mitologia</a></span></li>
+      <li><span>Precio</span><span>Por confirmar</span></li>
+    </ul>
+    <div class="botones"><a class="boton" href="/encargar/?taza=mitologia">Encargar esta taza</a></div>
+    <p class="aviso">Web de muestra: todavía no se cobra ni se envía. Si la encargas, te escribimos cuando esté disponible. Medidas orientativas, pendientes de confirmar con la imprenta.</p>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <span>Pedidos y dudas: <a class="correo" href="mailto:cafeinayotrasdrogas@gmail.com">cafeinayotrasdrogas@gmail.com</a></span>
+  <span class="sello">Web de muestra · aún no se vende</span>
+</footer>
+</div>
+</div>
+<script>
+document.querySelectorAll(".galeria").forEach(function (g) {
+  var img = g.querySelector(".principal img"), pie = g.querySelector(".pie-foto");
+  g.querySelectorAll("button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      img.src = b.dataset.src; img.alt = b.dataset.alt; pie.textContent = b.dataset.alt;
+      g.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+    });
+  });
+});
+</script>
+</body>
+</html>

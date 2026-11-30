@@ -4,99 +4,83 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>cafeína y otras drogas · tazas con dosis diaria</title>
-<meta name="description" content="Tazas ilustradas con un QR que lleva cada día a un dato nuevo, con sus fuentes.">
+<meta name="description" content="Tazas ilustradas con un QR discreto que lleva cada día a un dato nuevo, con sus fuentes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Josefin+Sans:wght@300;400&display=swap">
-<style>
-/* Portada de la colección: papel frío y tinta; cada temática enseña una miniatura de su ilustración ({ruta}/miniatura.jpg). */
-:root {
-  --papel: #eceeea; --papel-2: #f6f7f4; --tinta: #1c1d1f; --gris: #6a6e6a; --linea: #cfd3cd; --acento: #8a6a2f;
-  --f-titulo: "Fraunces", "Georgia", serif; --f-rotulo: "Josefin Sans", "Futura", "Helvetica Neue", sans-serif;
-}
-* { box-sizing: border-box; }
-html { background: var(--papel); }
-body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--f-titulo); font-size: 1.05rem; line-height: 1.55; }
-.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.envoltorio { max-width: 68rem; margin: 0 auto; }
-.franja { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: .8rem; border-bottom: 1px solid var(--linea);
-  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gris); }
-.franja .marca { color: var(--tinta); }
-.intro { padding-block: 3rem 2rem; display: grid; gap: .8rem; max-width: 40rem; }
-.intro h1 { margin: 0; font-weight: 400; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; text-wrap: balance; }
-.intro p { margin: 0; color: var(--gris); max-width: 58ch; }
-.rotulo { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--acento); margin: 0; }
-.rejilla { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 10px; }
-.rejilla li { display: flex; min-width: 0; border: 1px solid var(--linea); }
-.tema { flex: 1; display: grid; gap: .25rem; align-content: start; padding: 1.1rem 1.1rem 1.2rem; background: var(--papel-2); color: inherit; text-decoration: none; }
-.tema.activa { background: #0d0c0a; color: #eee5d1; }
-.tema.activa:hover, .tema.activa:focus-visible { background: #17140e; }
-.tema.activa-astro { background: #0c1626; color: #e3edf3; }
-.tema.activa-astro:hover, .tema.activa-astro:focus-visible { background: #122036; }
-.mini-astro { background: #0c1626; border-color: #4f5d74; }
-.tema.activa-sesgos { background: #f7ecd4; color: #1d1d1b; box-shadow: inset 0 0 0 2px #1d1d1b; }
-.tema.activa-sesgos .estado.vivo { color: #d6342c; }
-.tema.activa-sesgos:hover, .tema.activa-sesgos:focus-visible { background: #fdf6e6; }
-.mini-sesgos { border-color: #1d1d1b; }
-.tema.activa-animales { background: #163e3c; color: #f7efdc; }
-.tema.activa-animales .estado.vivo { color: #d9b878; }
-.tema.activa-animales:hover, .tema.activa-animales:focus-visible { background: #1d4c49; }
-.mini-animales { border-color: #a07a3c; }
-.tema.activa-laguna { background: #fdfbf7; color: #1c2236; box-shadow: inset 0 0 0 1px #2b3a67; }
-.tema.activa-laguna .estado.vivo { color: #2b3a67; }
-.tema.activa-laguna:hover, .tema.activa-laguna:focus-visible { background: #f3f1ec; }
-.mini-laguna { border-color: #c9d0e0; }
-a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
-.mini { position: relative; display: block; aspect-ratio: 2 / 1; max-width: 100%; margin-bottom: .7rem; overflow: hidden;
-  background: repeating-linear-gradient(135deg, transparent 0 7px, rgba(0,0,0,.035) 7px 8px), var(--papel); border: 1px solid var(--linea); }
-.mini img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
-/* Miniatura provisional de Mitología hasta tener la ilustración real */
-.mini-mitologia { background: radial-gradient(ellipse 80% 70% at 50% 100%, #1f1a10, #0d0c0a 70%); border-color: #6e5a34; }
-.mini-mitologia::before { content: ""; position: absolute; left: 50%; bottom: 12%; width: 56%; aspect-ratio: 2 / 1; transform: translateX(-50%);
-  border-radius: 999px 999px 0 0; background: repeating-conic-gradient(from 270deg at 50% 100%, #c9a45c 0deg 1deg, transparent 1deg 9deg);
-  -webkit-mask-image: radial-gradient(circle at 50% 100%, transparent 0 26%, #000 27% 66%, transparent 68%); mask-image: radial-gradient(circle at 50% 100%, transparent 0 26%, #000 27% 66%, transparent 68%); }
-.mini-mitologia::after { content: ""; position: absolute; left: 0; right: 0; bottom: 6%; height: 1px; background: #c9a45c; opacity: .6; }
-.nombre { font-weight: 600; font-size: 1.08rem; line-height: 1.25; }
-.estado { margin-top: .5rem; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
-.estado.vivo { color: #c9a45c; }
-.pie { border-top: 1px solid var(--linea); border-bottom: 0; }
-.correo { text-transform: none; letter-spacing: .05em; color: var(--tinta); user-select: all; word-break: break-all; }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="/assets/tienda.css">
 </head>
 <body>
 <div class="gutter">
 <div class="envoltorio">
-<header class="franja"><span class="marca">cafeína y otras drogas</span><span>Web de muestra</span></header>
-<section class="intro">
-  <p class="rotulo">Tazas con dosis diaria</p>
-  <h1>Una taza bonita y, cada mañana, un dato nuevo.</h1>
-  <p>Cada taza lleva un QR discreto. Al escanearlo llegas a la página de su temática, donde cada día hay un dato distinto, contado con precisión y con sus fuentes.</p>
+<header class="franja">
+  <a class="marca" href="/">cafeína y otras drogas</a>
+  <nav aria-label="Principal"><ul class="menu"><li><a href="/tazas/">Tazas</a></li><li><a href="/datos/">Prueba un dato</a></li><li><a href="/encargar/">Encargar</a></li></ul></nav>
+</header>
+<main>
+<section class="portada">
+  <div>
+    <p class="rotulo">Tazas ilustradas con dosis diaria</p>
+    <h1>Una taza bonita y, cada mañana, un dato nuevo.</h1>
+    <p>Cada taza es una ilustración pensada para quedarse en tu estantería. Y lleva un QR discreto: al escanearlo, cada día te espera un dato distinto sobre su temática, contado con precisión y con sus fuentes.</p>
+    <div class="botones"><a class="boton" href="/tazas/">Ver las tazas</a><a class="boton claro" href="/datos/">Prueba el dato de hoy</a></div>
+  </div>
+  <figure><img src="/tazas/mitologia/frente.jpg" alt="Taza de Mitología: ilustración art déco en negro y oro con el texto «Tu dosis diaria de mitología»" width="1200" height="1000" fetchpriority="high"></figure>
 </section>
-<ul class="rejilla">
-    <li><a class="tema activa activa-astro" href="astro/"><span class="mini mini-astro" aria-hidden="true"><img src="astro/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Astrofísica</span><span class="estado vivo">Ver la dosis de hoy →</span></a></li>
-    <li><a class="tema activa" href="mitologia/"><span class="mini mini-mitologia" aria-hidden="true"><img src="mitologia/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Mitología</span><span class="estado vivo">Ver la dosis de hoy →</span></a></li>
-    <li><a class="tema activa activa-sesgos" href="sesgos/"><span class="mini mini-sesgos" aria-hidden="true"><img src="sesgos/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Sesgos cognitivos</span><span class="estado vivo">Ver la dosis de hoy →</span></a></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Rutas del metabolismo</span><span class="estado">Próximamente</span></div></li>
-    <li><a class="tema activa activa-animales" href="animales-raros/"><span class="mini mini-animales" aria-hidden="true"><img src="animales-raros/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Fauna increíble</span><span class="estado vivo">Ver la dosis de hoy →</span></a></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Historia</span><span class="estado">Próximamente</span></div></li>
-    <li><a class="tema activa activa-laguna" href="intraducibles/"><span class="mini mini-laguna" aria-hidden="true"><img src="intraducibles/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Laguna léxica</span><span class="estado vivo">Ver la palabra de hoy →</span></a></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Datos de música</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Recetas veg y veganas</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Descubrimientos científicos</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Científicas y científicos</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Literatura</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Botánica</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Neurociencia</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Matemáticas bellas</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Química</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Océanos</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">El mundo invisible</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Filosofía</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Etimología</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Meteorología</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Estudios curiosos</span><span class="estado">Próximamente</span></div></li>
+
+<section class="seccion" aria-labelledby="t-coleccion">
+  <div class="cabeza"><div><p class="rotulo">La colección</p><h2 id="t-coleccion">Cinco temáticas, cinco estilos</h2></div><a href="/tazas/">Ver todas →</a></div>
+  <ul class="tazas">
+  <li><a class="taza" href="/tazas/mitologia/"><img src="/tazas/mitologia/frente.jpg" alt="Taza Mitología" loading="lazy" width="1200" height="1000">
+    <span class="texto"><span class="nombre">Mitología</span><span class="frase">Art déco negro y oro</span><span class="ir">Ver la taza →</span></span></a></li>
+  <li><a class="taza" href="/tazas/astro/"><img src="/tazas/astro/frente.jpg" alt="Taza Astrofísica" loading="lazy" width="1200" height="1000">
+    <span class="texto"><span class="nombre">Astrofísica</span><span class="frase">Grabado celeste</span><span class="ir">Ver la taza →</span></span></a></li>
+  <li><a class="taza" href="/tazas/sesgos/"><img src="/tazas/sesgos/frente.jpg" alt="Taza Sesgos cognitivos" loading="lazy" width="1200" height="1000">
+    <span class="texto"><span class="nombre">Sesgos cognitivos</span><span class="frase">Op-art geométrico</span><span class="ir">Ver la taza →</span></span></a></li>
+  <li><a class="taza" href="/tazas/animales-raros/"><img src="/tazas/animales-raros/frente.jpg" alt="Taza Fauna increíble" loading="lazy" width="1200" height="1000">
+    <span class="texto"><span class="nombre">Fauna increíble</span><span class="frase">Lámina naturalista</span><span class="ir">Ver la taza →</span></span></a></li>
+  <li><a class="taza" href="/tazas/intraducibles/"><img src="/tazas/intraducibles/frente.jpg" alt="Taza Laguna léxica" loading="lazy" width="1200" height="1000">
+    <span class="texto"><span class="nombre">Laguna léxica</span><span class="frase">Minimalismo de tinta</span><span class="ir">Ver la taza →</span></span></a></li>
 </ul>
-<footer class="franja pie"><span>Pedidos: <span class="correo">cafeinayotrasdrogas@gmail.com</span></span><span>Disponibles: Mitología, Astrofísica, Sesgos cognitivos, Fauna increíble y Laguna léxica</span></footer>
+
+</section>
+
+<section class="seccion" aria-labelledby="t-como">
+  <div class="como">
+    <div>
+      <p class="rotulo">Cómo funciona</p>
+      <h2 id="t-como">El café de siempre, con algo nuevo que contar</h2>
+      <ol class="pasos">
+        <li><strong>Elige tu taza</strong><span>Cada temática tiene su propia ilustración y su propio estilo.</span></li>
+        <li><strong>Escanea el QR con el móvil</strong><span>Está en un lateral, pequeño, para que no le quite protagonismo al dibujo.</span></li>
+        <li><strong>Lee la dosis del día</strong><span>Cada día cambia. Puedes volver a los días anteriores, y cada dato cita de dónde sale.</span></li>
+      </ol>
+    </div>
+    <figure class="movil">
+      <img src="/assets/movil-dato.jpg" alt="Captura de un móvil mostrando el dato del día de Mitología" width="560" height="1165" loading="lazy">
+      <figcaption>Lo que ves al escanear</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="seccion" aria-labelledby="t-por">
+  <p class="rotulo">Por qué estas tazas</p>
+  <h2 id="t-por">Primero bonitas. Luego, curiosas.</h2>
+  <div class="pilares">
+    <div><h3>La ilustración manda</h3><p>Diseños envolventes de borde a borde. El texto es breve y la marca, apenas una firma en el borde.</p></div>
+    <div><h3>Datos con fuentes</h3><p>Cada dato cita su origen. Lo que no se puede confirmar, se dice.</p></div>
+    <div><h3>Sin aplicaciones</h3><p>El QR abre una página web normal. No hace falta registrarse ni instalar nada.</p></div>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="botones"><a class="boton" href="/encargar/">Encargar una taza</a><a class="boton claro" href="/encargar/#contacto">Escríbenos</a></div>
+</section>
+</main>
+<footer class="pie">
+  <span>Pedidos y dudas: <a class="correo" href="mailto:cafeinayotrasdrogas@gmail.com">cafeinayotrasdrogas@gmail.com</a></span>
+  <span class="sello">Web de muestra · aún no se vende</span>
+</footer>
 </div>
 </div>
 </body>
