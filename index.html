@@ -42,6 +42,10 @@ body { margin: 0; background: var(--papel); color: var(--tinta); font-family: va
 .tema.activa-animales .estado.vivo { color: #d9b878; }
 .tema.activa-animales:hover, .tema.activa-animales:focus-visible { background: #1d4c49; }
 .mini-animales { border-color: #a07a3c; }
+.tema.activa-laguna { background: #fdfbf7; color: #1c2236; box-shadow: inset 0 0 0 1px #2b3a67; }
+.tema.activa-laguna .estado.vivo { color: #2b3a67; }
+.tema.activa-laguna:hover, .tema.activa-laguna:focus-visible { background: #f3f1ec; }
+.mini-laguna { border-color: #c9d0e0; }
 a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
 .mini { position: relative; display: block; aspect-ratio: 2 / 1; max-width: 100%; margin-bottom: .7rem; overflow: hidden;
   background: repeating-linear-gradient(135deg, transparent 0 7px, rgba(0,0,0,.035) 7px 8px), var(--papel); border: 1px solid var(--linea); }
@@ -75,7 +79,7 @@ a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Rutas del metabolismo</span><span class="estado">Próximamente</span></div></li>
     <li><a class="tema activa activa-animales" href="animales-raros/"><span class="mini mini-animales" aria-hidden="true"><img src="animales-raros/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Fauna increíble</span><span class="estado vivo">Ver la dosis de hoy →</span></a></li>
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Historia</span><span class="estado">Próximamente</span></div></li>
-    <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Conceptos intraducibles</span><span class="estado">Próximamente</span></div></li>
+    <li><a class="tema activa activa-laguna" href="intraducibles/"><span class="mini mini-laguna" aria-hidden="true"><img src="intraducibles/miniatura.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nombre">Laguna léxica</span><span class="estado vivo">Ver la palabra de hoy →</span></a></li>
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Datos de música</span><span class="estado">Próximamente</span></div></li>
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Recetas veg y veganas</span><span class="estado">Próximamente</span></div></li>
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Descubrimientos científicos</span><span class="estado">Próximamente</span></div></li>
@@ -92,7 +96,7 @@ a:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Meteorología</span><span class="estado">Próximamente</span></div></li>
     <li><div class="tema"><span class="mini" aria-hidden="true"></span><span class="nombre">Estudios curiosos</span><span class="estado">Próximamente</span></div></li>
 </ul>
-<footer class="franja pie"><span>Pedidos: <span class="correo">cafeinayotrasdrogas@gmail.com</span></span><span>Disponibles: Mitología, Astrofísica, Sesgos cognitivos y Fauna increíble</span></footer>
+<footer class="franja pie"><span>Pedidos: <span class="correo">cafeinayotrasdrogas@gmail.com</span></span><span>Disponibles: Mitología, Astrofísica, Sesgos cognitivos, Fauna increíble y Laguna léxica</span></footer>
 </div>
 </div>
 </body>

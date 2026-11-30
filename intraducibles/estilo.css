@@ -1,0 +1,85 @@
+/* Laguna léxica · minimalismo japonés: blanco roto, mucho aire, un acento índigo.
+   Composición: franja de marca, mancha de tinta, entrada de diccionario como cabecera,
+   la palabra del día como protagonista, filete fino y pie. */
+:root {
+  --papel: #f8f5ef;
+  --papel-2: #fdfbf7;
+  --tinta: #1c2236;
+  --indigo: #2b3a67;
+  --lavado: #c9d0e0;
+  --gris: #77746c;
+
+  --f-texto: "EB Garamond", "Garamond", "Georgia", serif;
+  --f-rotulo: "Josefin Sans", "Helvetica Neue", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: var(--papel); color: var(--tinta);
+  font-family: var(--f-texto); font-size: 1.18rem; line-height: 1.65;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.franja {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between;
+  padding-block: .8rem;
+  font-family: var(--f-rotulo); font-size: .7rem; font-weight: 300; letter-spacing: .24em; text-transform: uppercase;
+  color: var(--gris);
+}
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--indigo); }
+.marca b { font-weight: 300; color: var(--indigo); }
+.sello { color: var(--indigo); }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 3rem; padding-block: 3rem 4rem; }
+.cabecera { position: relative; width: 100%; max-width: 40rem; display: grid; gap: .1rem; text-align: left; }
+.mancha {
+  position: absolute; left: -2.5rem; top: -2rem; width: 9rem; height: 9rem; max-width: 40vw;
+  border-radius: 46% 54% 40% 60% / 55% 45% 55% 45%;
+  background: radial-gradient(circle at 40% 40%, rgba(43, 58, 103, .30), rgba(43, 58, 103, .08) 55%, transparent 72%);
+  filter: blur(2px);
+  pointer-events: none;
+}
+.dosis-de { position: relative; margin: 0; font-family: var(--f-rotulo); font-size: .72rem; font-weight: 300; letter-spacing: .3em; text-transform: uppercase; color: var(--gris); }
+.tema { position: relative; margin: 0; font-weight: 700; font-size: clamp(2rem, 7vw, 2.6rem); line-height: 1.15; color: var(--tinta); }
+.fonetica { position: relative; margin: 0; color: var(--gris); font-size: 1.1rem; }
+.definicion { position: relative; margin: .3rem 0 0; max-width: 34rem; color: var(--tinta); font-size: 1.12rem; }
+
+.dato { position: relative; width: 100%; max-width: 40rem; padding: 2rem 0 0; border-top: 1px solid var(--indigo); }
+.dato.entra > * { animation: aparece .8s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .08s; }
+.dato.entra > *:nth-child(3) { animation-delay: .16s; }
+.dato.entra > *:nth-child(4) { animation-delay: .22s; }
+@keyframes aparece { from { opacity: .001; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem;
+  font-family: var(--f-rotulo); font-size: .7rem; font-weight: 300; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); margin-bottom: 2rem; }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--indigo); font-variant-numeric: tabular-nums; }
+.cultura { margin: 0 0 .2rem; font-family: var(--f-rotulo); font-size: .78rem; font-weight: 400; letter-spacing: .18em; text-transform: uppercase; color: var(--indigo); }
+.dato h2 { margin: 0 0 1.2rem; font-weight: 500; font-style: italic; font-size: clamp(2.6rem, 10vw, 3.8rem); line-height: 1.05; color: var(--indigo); overflow-wrap: anywhere; }
+.texto { display: grid; gap: .9rem; }
+.texto p { margin: 0; max-width: 60ch; }
+.nota { margin-top: 1.6rem; padding-left: 1rem; border-left: 1px solid var(--lavado); color: var(--gris); font-size: 1.05rem; }
+.nota strong { display: block; font-family: var(--f-rotulo); font-weight: 400; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; color: var(--indigo); margin-bottom: .2rem; }
+.fuentes { margin-top: 2rem; }
+.fuentes h3 { margin: 0 0 .3rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gris); }
+.fuentes ul { margin: 0; padding: 0; list-style: none; font-size: 1rem; color: var(--gris); }
+.revision { margin: 1.4rem 0 0; font-family: var(--f-rotulo); font-size: .64rem; font-weight: 300; letter-spacing: .16em; text-transform: uppercase; color: var(--gris); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.4rem; }
+.dias button, .copiar {
+  font: inherit; font-family: var(--f-rotulo); font-size: .7rem; font-weight: 400; letter-spacing: .22em; text-transform: uppercase;
+  color: var(--indigo); background: none; border: 0; border-bottom: 1px solid transparent; padding: .3rem 0; cursor: pointer;
+}
+.dias button:hover:not(:disabled), .copiar:hover { border-bottom-color: var(--indigo); }
+.dias button:disabled { opacity: .3; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 1px solid var(--indigo); outline-offset: 4px; }
+
+.greca { height: 1px; background: var(--lavado); margin-inline: max(16px, env(safe-area-inset-left, 0px)); }
+.pie { padding-block: 1rem 1.4rem; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
+.correo { font-family: var(--f-texto); font-size: 1rem; text-transform: none; letter-spacing: .02em; color: var(--indigo); user-select: all; word-break: break-all; }
+.copiar { font-size: .62rem; }
