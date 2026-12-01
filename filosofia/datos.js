@@ -1,12 +1,12 @@
 /*
-  Datos de la temática Filosofía («Tu dosis diaria de duda»).
+  Datos de la temática Filosofía («Pienso, luego café.»).
   - "inicio": día en que se muestra la dosis 1. Cada día avanza una y,
     al acabar la lista, vuelve a empezar.
   - "cultura" = autor y época. "titulo" = la idea en una frase.
   - "revision": "pendiente" muestra el aviso de dato de muestra.
 */
 window.DOSIS = {
-  tema: "duda",
+  tema: "filosofía",
   inicio: "2026-12-01",
   muestra: true,
   datos: [
