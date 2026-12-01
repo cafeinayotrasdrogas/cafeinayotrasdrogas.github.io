@@ -163,3 +163,7 @@ form { display: grid; gap: 1rem; }
 .tema.activa-filosofia .estado.vivo { color: #966c4e; }
 .tema.activa-filosofia:hover, .tema.activa-filosofia:focus-visible { background: #fbfaf8; }
 .mini-filosofia { border-color: #d9d4cf; }
+.tema.activa-microbiologia { background: #f6f1e2; color: #3e4224; box-shadow: inset 0 0 0 1px #ddd6b8; }
+.tema.activa-microbiologia .estado.vivo { color: #8a7230; }
+.tema.activa-microbiologia:hover, .tema.activa-microbiologia:focus-visible { background: #fcf9ef; }
+.mini-microbiologia { border-color: #ddd6b8; }
