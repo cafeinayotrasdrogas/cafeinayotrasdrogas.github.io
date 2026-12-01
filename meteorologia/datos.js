@@ -1,5 +1,5 @@
 /*
-  Datos de la temática Meteorología («Tormenta en una taza.»).
+  Datos de la temática Meteorología («Hoy, 100 % de probabilidad de café.»).
   - "inicio": día en que se muestra la dosis 1. Cada día avanza una y,
     al acabar la lista, vuelve a empezar.
   - "cultura" = lugar y fecha. "titulo" = el dato en una frase.
