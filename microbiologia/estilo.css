@@ -75,3 +75,4 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--oro); outline-o
 .pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
 .copiar { padding: .3rem .7rem; font-size: .62rem; }
+.dosis-de.bajo { margin: .6rem 0 0; }
