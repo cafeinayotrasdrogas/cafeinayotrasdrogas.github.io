@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meteorología · Tazas · cafeína y otras drogas</title>
+<meta name="description" content="Un óleo de pinceladas en remolino, a medio camino entre Van Gogh y las olas japonesas: nubes crema, un mar de azul de Prusia y dos rayos que parten el cielo. Cada día, un dato de meteorología con sus fuentes: récords, rayos, nubes y algún mito desmontado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="/assets/tienda.css">
+</head>
+<body>
+<div class="gutter">
+<div class="envoltorio">
+<header class="franja">
+  <a class="marca" href="/">cafeína y otras drogas</a>
+  <nav aria-label="Principal"><ul class="menu"><li><a href="/tazas/" aria-current="page">Tazas</a></li><li><a href="/datos/">Prueba un dato</a></li><li><a href="/encargar/">Encargar</a></li></ul></nav>
+</header>
+<main>
+<p class="migas"><a href="/tazas/">Tazas</a> / Meteorología</p>
+<section class="ficha">
+  <div class="galeria">
+    <figure class="principal"><img src="/tazas/meteorologia/foto.jpg" alt="Detalle del diseño" width="1200" height="1000"></figure>
+    <p class="pie-foto">Detalle del diseño</p>
+    <ul class="miniaturas" style="grid-template-columns:repeat(2,1fr)"><li><button type="button" aria-pressed="true" data-src="/tazas/meteorologia/foto.jpg" data-alt="Detalle del diseño"><img src="/tazas/meteorologia/foto.jpg" alt="" loading="lazy"></button></li><li><button type="button" aria-pressed="false" data-src="/tazas/meteorologia/diseno.jpg" data-alt="Diseño completo, desplegado"><img src="/tazas/meteorologia/diseno.jpg" alt="" loading="lazy"></button></li></ul>
+  </div>
+  <div>
+    <p class="rotulo">Óleo de tormenta</p>
+    <h1>Meteorología</h1>
+    <p class="frase">«Tormenta en una taza.»</p>
+    <p class="descripcion">Un óleo de pinceladas en remolino, a medio camino entre Van Gogh y las olas japonesas: nubes crema, un mar de azul de Prusia y dos rayos que parten el cielo. Cada día, un dato de meteorología con sus fuentes: récords, rayos, nubes y algún mito desmontado.</p>
+    <div class="muestra-dato">
+      <p class="rotulo">Un ejemplo de lo que leerás</p>
+      <p><strong>Un rayo calienta el aire unas cinco veces más que la superficie del Sol</strong></p>
+      <p><a href="/meteorologia/">Ver el dato de hoy →</a></p>
+    </div>
+    <ul class="detalles">
+      <li><span>Taza</span><span>Cerámica blanca, 11 oz (unos 325 ml)</span></li>
+      <li><span>Impresión</span><span>Alrededor de toda la taza</span></li>
+      <li><span>QR</span><span>Lleva a <a href="/meteorologia/">cafeinayotrasdrogas.github.io/meteorologia</a></span></li>
+      <li><span>Precio</span><span>Por confirmar</span></li>
+    </ul>
+    
+    <div class="botones"><a class="boton" href="/encargar/?taza=meteorologia">Encargar esta taza</a></div>
+    <p class="aviso">Web de muestra: todavía no se cobra ni se envía. Si la encargas, te escribimos cuando esté disponible. Medidas orientativas, pendientes de confirmar con la imprenta.</p>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <span>Pedidos y dudas: <a class="correo" href="mailto:cafeinayotrasdrogas@gmail.com">cafeinayotrasdrogas@gmail.com</a></span>
+  <span class="sello">Web de muestra · aún no se vende</span>
+</footer>
+</div>
+</div>
+<script>
+document.querySelectorAll(".galeria").forEach(function (g) {
+  var img = g.querySelector(".principal img"), pie = g.querySelector(".pie-foto");
+  g.querySelectorAll("button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      img.src = b.dataset.src; img.alt = b.dataset.alt; pie.textContent = b.dataset.alt;
+      g.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+    });
+  });
+});
+</script>
+</body>
+</html>
