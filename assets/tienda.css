@@ -159,3 +159,7 @@ form { display: grid; gap: 1rem; }
 .galeria .principal img { aspect-ratio: 4 / 3; }
 .galeria button img { aspect-ratio: 4 / 3; }
 .taza img { aspect-ratio: 4 / 3; }
+.tema.activa-filosofia { background: #f3f1ee; color: #34312f; box-shadow: inset 0 0 0 1px #d9d4cf; }
+.tema.activa-filosofia .estado.vivo { color: #966c4e; }
+.tema.activa-filosofia:hover, .tema.activa-filosofia:focus-visible { background: #fbfaf8; }
+.mini-filosofia { border-color: #d9d4cf; }
