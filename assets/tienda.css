@@ -167,3 +167,7 @@ form { display: grid; gap: 1rem; }
 .tema.activa-microbiologia .estado.vivo { color: #8a7230; }
 .tema.activa-microbiologia:hover, .tema.activa-microbiologia:focus-visible { background: #fcf9ef; }
 .mini-microbiologia { border-color: #ddd6b8; }
+.tema.activa-historia { background: #f3e6cc; color: #3e2414; box-shadow: inset 0 0 0 1px #dcc6a0; }
+.tema.activa-historia .estado.vivo { color: #9c6a3a; }
+.tema.activa-historia:hover, .tema.activa-historia:focus-visible { background: #faf2e1; }
+.mini-historia { border-color: #dcc6a0; }
