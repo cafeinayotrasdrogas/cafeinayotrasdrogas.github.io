@@ -36,9 +36,17 @@
 
   function lista(el, items, etiqueta) {
     el.textContent = "";
-    items.forEach(function (t) {
+    (items || []).forEach(function (t) {
       var n = document.createElement(etiqueta);
-      n.textContent = t;
+      if (t && t.url) {
+        // fuente con enlace: { texto: "...", url: "https://..." }
+        n.appendChild(document.createTextNode(t.texto + " "));
+        var a = document.createElement("a");
+        a.href = t.url; a.textContent = "Ver la fuente"; a.rel = "noopener"; a.target = "_blank";
+        n.appendChild(a);
+      } else {
+        n.textContent = t;
+      }
       el.appendChild(n);
     });
   }
@@ -52,6 +60,23 @@
     $("[data-titulo]").textContent = d.titulo;
     lista($("[data-texto]"), d.texto, "p");
     lista($("[data-fuentes]"), d.fuentes, "li");
+
+    // Campos opcionales de las temáticas de recetas (no afectan a las demás)
+    var ing = $("[data-ingredientes]");
+    if (ing) { lista(ing, d.ingredientes, "li"); ing.parentNode.hidden = !d.ingredientes; }
+    var pasos = $("[data-pasos]");
+    if (pasos) { lista(pasos, d.pasos, "li"); pasos.parentNode.hidden = !d.pasos; }
+    var ficha = $("[data-ficha]");
+    if (ficha) {
+      ficha.textContent = "";
+      [["Raciones", d.raciones], ["Tiempo", d.tiempo], ["Dificultad", d.dificultad]].forEach(function (c) {
+        if (!c[1]) return;
+        var li = document.createElement("li"), b = document.createElement("span");
+        b.textContent = c[0]; li.appendChild(b); li.appendChild(document.createTextNode(c[1]));
+        ficha.appendChild(li);
+      });
+      ficha.hidden = !ficha.childNodes.length;
+    }
 
     var nota = $("[data-nota]");
     nota.hidden = !d.nota;

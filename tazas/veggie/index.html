@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recetas veggie · Tazas · cafeína y otras drogas</title>
+<meta name="description" content="Una acuarela de huerta sobre papel crema: higos, setas, alcachofas, tomates en rama, pimientos, ajos, una botella de aceite y un mortero, entre hojas de salvia y romero. Cada día, una receta vegetariana de verdad, con sus cantidades, sus pasos y su fuente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="/assets/tienda.css">
+</head>
+<body>
+<div class="gutter">
+<div class="envoltorio">
+<header class="franja">
+  <a class="marca" href="/">cafeína y otras drogas</a>
+  <nav aria-label="Principal"><ul class="menu"><li><a href="/tazas/" aria-current="page">Tazas</a></li><li><a href="/datos/">Prueba un dato</a></li><li><a href="/encargar/">Encargar</a></li></ul></nav>
+</header>
+<main>
+<p class="migas"><a href="/tazas/">Tazas</a> / Recetas veggie</p>
+<section class="ficha">
+  <div class="galeria">
+    <figure class="principal"><img src="/tazas/veggie/foto.jpg" alt="Foto de ambiente (imagen generada; la taza real puede variar)" width="1200" height="1000"></figure>
+    <p class="pie-foto">Foto de ambiente (imagen generada; la taza real puede variar)</p>
+    <ul class="miniaturas" style="grid-template-columns:repeat(3,1fr)"><li><button type="button" aria-pressed="true" data-src="/tazas/veggie/foto.jpg" data-alt="Foto de ambiente (imagen generada; la taza real puede variar)"><img src="/tazas/veggie/foto.jpg" alt="" loading="lazy"></button></li><li><button type="button" aria-pressed="false" data-src="/tazas/veggie/detalle.jpg" data-alt="Detalle del diseño, el lado del lema"><img src="/tazas/veggie/detalle.jpg" alt="" loading="lazy"></button></li><li><button type="button" aria-pressed="false" data-src="/tazas/veggie/diseno.jpg" data-alt="Diseño completo, desplegado"><img src="/tazas/veggie/diseno.jpg" alt="" loading="lazy"></button></li></ul>
+  </div>
+  <div>
+    <p class="rotulo">Acuarela de huerta</p>
+    <h1>Recetas veggie</h1>
+    <p class="frase">Tu receta veggie de cada día</p>
+    <p class="descripcion">Una acuarela de huerta sobre papel crema: higos, setas, alcachofas, tomates en rama, pimientos, ajos, una botella de aceite y un mortero, entre hojas de salvia y romero. Cada día, una receta vegetariana de verdad, con sus cantidades, sus pasos y su fuente.</p>
+    <div class="muestra-dato">
+      <p class="rotulo">Un ejemplo de lo que leerás</p>
+      <p><strong>Garbanzos con espinacas, a la sevillana</strong></p>
+      <p><a href="/veggie/">Ver la receta de hoy →</a></p>
+    </div>
+    <ul class="detalles">
+      <li><span>Taza</span><span>Cerámica blanca, 11 oz (unos 325 ml)</span></li>
+      <li><span>Impresión</span><span>Alrededor de toda la taza</span></li>
+      <li><span>QR</span><span>Lleva a <a href="/veggie/">cafeinayotrasdrogas.github.io/veggie</a></span></li>
+      <li><span>Precio</span><span>Por confirmar</span></li>
+    </ul>
+    
+    <div class="botones"><a class="boton" href="/encargar/?taza=veggie">Encargar esta taza</a></div>
+    <p class="aviso">Web de muestra: todavía no se cobra ni se envía. Si la encargas, te escribimos cuando esté disponible. Medidas orientativas, pendientes de confirmar con la imprenta.</p>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <span>Pedidos y dudas: <a class="correo" href="mailto:cafeinayotrasdrogas@gmail.com">cafeinayotrasdrogas@gmail.com</a></span>
+  <span class="sello">Web de muestra · aún no se vende</span>
+</footer>
+</div>
+</div>
+<script>
+document.querySelectorAll(".galeria").forEach(function (g) {
+  var img = g.querySelector(".principal img"), pie = g.querySelector(".pie-foto");
+  g.querySelectorAll("button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      img.src = b.dataset.src; img.alt = b.dataset.alt; pie.textContent = b.dataset.alt;
+      g.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+    });
+  });
+});
+</script>
+</body>
+</html>

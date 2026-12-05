@@ -183,3 +183,7 @@ form { display: grid; gap: 1rem; }
 .tema.activa-estudios .estado.vivo { color: #b25f4a; }
 .tema.activa-estudios:hover, .tema.activa-estudios:focus-visible { background: #fbf5ea; }
 .mini-estudios { border-color: #d8c6aa; }
+.tema.activa-veggie { background: #f8efe2; color: #483428; box-shadow: inset 0 0 0 1px #dccbb3; }
+.tema.activa-veggie .estado.vivo { color: #6f8a55; }
+.tema.activa-veggie:hover, .tema.activa-veggie:focus-visible { background: #fdf8f0; }
+.mini-veggie { border-color: #dccbb3; }
