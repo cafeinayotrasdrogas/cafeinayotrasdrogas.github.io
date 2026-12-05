@@ -1,0 +1,103 @@
+/* Recetas veggie · acuarela de huerta: papel crema cálido, tinta parda como el lema
+   de la taza, verde salvia de las hojas y rojo tomate como acento. */
+:root {
+  --papel: #f8efe2; --papel-2: #fdf8f0; --tinta: #483428; --tinta-2: #73604f; --tenue: #dccbb3;
+  --salvia: #6f8a55; --salvia-claro: rgba(111, 138, 85, .12); --tomate: #c9553d;
+  --f-texto: "Lora", "Georgia", serif;
+  --f-lema: "Satisfy", "Brush Script MT", cursive;
+  --f-rotulo: "Josefin Sans", "Futura", "Helvetica Neue", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(201, 85, 61, .07), transparent 40%),
+    radial-gradient(ellipse at 95% 30%, rgba(111, 138, 85, .10), transparent 45%),
+    radial-gradient(ellipse at 20% 95%, rgba(214, 170, 90, .12), transparent 45%),
+    var(--papel);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.08rem; line-height: 1.65;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--tomate); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); padding: .15rem .55rem; letter-spacing: .18em; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 1.6rem 3rem; }
+
+/* Portada: la acuarela de la taza con el lema en su hueco, como en la cerámica */
+.portada { position: relative; width: 100%; max-width: 70rem; container-type: inline-size; }
+.lamina { display: block; width: 100%; height: auto; border-radius: 6px;
+  -webkit-mask-image: radial-gradient(ellipse 72% 80% at 50% 50%, #000 70%, transparent 100%);
+          mask-image: radial-gradient(ellipse 72% 80% at 50% 50%, #000 70%, transparent 100%); }
+.cabecera { position: absolute; left: 36.3%; top: 50%; transform: translate(-50%, -58%); display: grid; justify-items: center; text-align: center; }
+.tema { margin: 0; font-family: var(--f-lema); font-weight: 400; font-size: 6.6cqw; line-height: 1.1; white-space: nowrap; color: var(--tinta); }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-weight: 300; font-size: 2.1cqw; letter-spacing: .08em; color: var(--tinta-2); }
+@media (max-width: 640px) {
+  .portada { display: grid; justify-items: center; }
+  .lamina { aspect-ratio: 4 / 3; object-fit: cover; object-position: 78% 50%; }
+  .cabecera { position: static; transform: none; margin-top: -.6rem; }
+  .tema { font-size: clamp(2.4rem, 13vw, 3.4rem); }
+  .dosis-de { font-size: 1.05rem; }
+}
+
+.dato { position: relative; width: 100%; max-width: 46rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.6rem) 2rem; background: var(--papel-2);
+  border: 1px solid var(--tenue); border-radius: 10px; box-shadow: 0 18px 36px -24px rgba(72, 52, 40, .45); }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--tomate); }
+.cultura { margin: 1.3rem 0 0; font-family: var(--f-rotulo); font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; color: var(--salvia); }
+.dato h2 { margin: .1rem 0 .7rem; font-family: var(--f-lema); font-weight: 400; font-size: clamp(2.1rem, 8vw, 2.9rem); line-height: 1.15; text-wrap: balance; }
+.texto p { margin: 0 0 .9rem; font-style: italic; color: var(--tinta-2); }
+
+.ficha { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 1.4rem; padding: 0; }
+.ficha[hidden] { display: none; }
+.ficha li { display: flex; gap: .45rem; align-items: baseline; padding: .3rem .8rem; border-radius: 999px; background: var(--salvia-claro); font-size: .95rem; }
+.ficha li span { font-family: var(--f-rotulo); font-size: .64rem; letter-spacing: .18em; text-transform: uppercase; color: var(--salvia); }
+
+.receta { display: grid; gap: 1.6rem; }
+@media (min-width: 760px) { .receta { grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr); gap: 2.2rem; } }
+.receta h3, .fuentes h3 { margin: 0 0 .6rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); }
+.ingredientes ul { list-style: none; margin: 0; padding: 0; }
+.ingredientes li { position: relative; padding: .32rem 0 .32rem 1.5rem; border-bottom: 1px dotted var(--tenue); font-size: 1rem; line-height: 1.45; }
+.ingredientes li::before { content: ""; position: absolute; left: .1rem; top: .78rem; width: .62rem; height: .38rem; border-radius: 0 100% 0 100%;
+  background: var(--salvia); transform: rotate(-30deg); opacity: .85; }
+.pasos ol { list-style: none; counter-reset: paso; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.pasos li { counter-increment: paso; position: relative; padding-left: 2.6rem; }
+.pasos li::before { content: counter(paso); position: absolute; left: 0; top: .1rem; width: 1.8rem; height: 1.8rem; display: grid; place-items: center;
+  border-radius: 50%; border: 1.5px solid var(--tomate); color: var(--tomate); font-family: var(--f-rotulo); font-size: .85rem; }
+.receta section[hidden] { display: none; }
+
+.nota { display: grid; gap: .2rem; margin: 1.6rem 0 0; padding: .85rem 1.1rem; border-radius: 8px; background: rgba(201, 85, 61, .07); font-size: 1rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 400; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tomate); }
+.nota[hidden] { display: none; }
+.fuentes { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: .95rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.fuentes li + li { margin-top: .35rem; }
+.fuentes li::marker { color: var(--salvia); }
+.fuentes a { color: var(--salvia); text-underline-offset: 3px; white-space: nowrap; }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta);
+  background: var(--papel-2); border: 1px solid var(--tenue); border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { border-color: var(--salvia); color: var(--salvia); }
+.dias button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--tomate); outline-offset: 2px; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
+.copiar { padding: .3rem .7rem; font-size: .62rem; }

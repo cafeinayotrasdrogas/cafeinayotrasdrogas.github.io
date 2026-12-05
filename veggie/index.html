@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tu receta veggie de cada día · cafeína y otras drogas</title>
+<meta name="description" content="Cada día, una receta vegetariana de verdad, con sus cantidades, sus pasos y su fuente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Satisfy&family=Lora:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="franja gutter">
+  <a class="marca" href="../">cafeína <b>y otras drogas</b></a>
+  <span class="sello">Web de muestra</span>
+</header>
+
+<main class="escena gutter">
+  <div class="portada">
+    <img class="lamina" src="ilustracion.jpg" alt="Acuarela de verduras: higos, setas, alcachofas, tomates, pimientos, ajos, aceite y un mortero" width="1800" height="1018">
+    <div class="cabecera">
+      <h1 class="tema">Tu receta veggie</h1>
+      <p class="dosis-de">de cada día</p>
+    </div>
+  </div>
+
+  <article class="dato" data-dato aria-live="polite">
+    <div class="meta"><time data-fecha></time><span data-numero></span></div>
+    <p class="cultura" data-cultura></p>
+    <h2 data-titulo>Cargando la receta de hoy…</h2>
+    <div class="texto" data-texto></div>
+    <ul class="ficha" data-ficha hidden></ul>
+
+    <div class="receta">
+      <section class="ingredientes" hidden>
+        <h3>Ingredientes</h3>
+        <ul data-ingredientes></ul>
+      </section>
+      <section class="pasos" hidden>
+        <h3>Paso a paso</h3>
+        <ol data-pasos></ol>
+      </section>
+    </div>
+
+    <aside class="nota" data-nota hidden><strong>Bueno saberlo</strong><span data-nota-texto></span></aside>
+    <section class="fuentes">
+      <h3>Fuente</h3>
+      <ul data-fuentes></ul>
+    </section>
+    <p class="revision" data-revision hidden>Receta de muestra · pendiente de cotejar con la fuente</p>
+  </article>
+
+  <nav class="dias" aria-label="Otros días">
+    <button type="button" id="ant" data-ant>‹ Día anterior</button>
+    <button type="button" id="hoy" data-hoy>Hoy</button>
+    <button type="button" id="sig" data-sig>Día siguiente ›</button>
+  </nav>
+</main>
+
+<footer class="franja pie gutter">
+  <p>¿Quieres esta taza? <span class="correo" data-correo>cafeinayotrasdrogas@gmail.com</span>
+    <button type="button" class="copiar" id="copiar" data-copiar>Copiar</button></p>
+  <a href="../">Ver la colección</a>
+</footer>
+
+<script src="datos.js"></script>
+<script src="../assets/dosis.js"></script>
+</body>
+</html>
