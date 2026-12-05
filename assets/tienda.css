@@ -179,3 +179,7 @@ form { display: grid; gap: 1rem; }
 .tema.activa-metabolismo .estado.vivo { color: #4f8f78; }
 .tema.activa-metabolismo:hover, .tema.activa-metabolismo:focus-visible { background: #fbf7ee; }
 .mini-metabolismo { border-color: #dcd3c4; }
+.tema.activa-estudios { background: #f6ecdb; color: #42302a; box-shadow: inset 0 0 0 1px #d8c6aa; }
+.tema.activa-estudios .estado.vivo { color: #b25f4a; }
+.tema.activa-estudios:hover, .tema.activa-estudios:focus-visible { background: #fbf5ea; }
+.mini-estudios { border-color: #d8c6aa; }
