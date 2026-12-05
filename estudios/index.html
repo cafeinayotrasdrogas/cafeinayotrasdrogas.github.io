@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estudios curiosos · cafeína y otras drogas</title>
+<meta name="description" content="Cada día, un estudio científico curioso, con sus fuentes y sus matices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Josefin+Sans:wght@300;400&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="franja gutter">
+  <a class="marca" href="../">cafeína <b>y otras drogas</b></a>
+  <span class="sello">Web de muestra</span>
+</header>
+
+<main class="escena gutter">
+  <div class="cabecera">
+    <svg class="espiral" viewBox="-2 -2 166 104" aria-hidden="true"><rect class="marco" x="0" y="0" width="161.8" height="100"/><path class="reja" d="M100 0 V100 M100 61.8 H161.8 M123.6 61.8 V100 M100 76.4 H123.6 M114.6 61.8 V76.4"/><path class="curva" d="M0 100 A100 100 0 0 1 100 0 A61.8 61.8 0 0 1 161.8 61.8 A38.2 38.2 0 0 1 123.6 100 A23.6 23.6 0 0 1 100 76.4 A14.6 14.6 0 0 1 114.6 61.8"/><path class="campana" d="M6 96 C 30 96, 38 52, 52 52 S 74 96, 98 96"/></svg>
+    <p class="dosis-de">Tu dosis diaria de</p>
+    <h1 class="tema">estudios curiosos</h1>
+    <div class="trazo" aria-hidden="true"></div>
+  </div>
+
+  <article class="dato" data-dato aria-live="polite">
+    <div class="meta"><time data-fecha></time><span data-numero></span></div>
+    <p class="cultura" data-cultura></p>
+    <h2 data-titulo>Cargando la dosis de hoy…</h2>
+    <div class="texto" data-texto></div>
+    <aside class="nota" data-nota hidden><strong>Matiz</strong><span data-nota-texto></span></aside>
+    <section class="fuentes">
+      <h3>Fuentes</h3>
+      <ul data-fuentes></ul>
+    </section>
+    <p class="revision" data-revision hidden>Dato de muestra · cotejado solo con fuentes secundarias, pendiente del artículo completo</p>
+  </article>
+
+  <nav class="dias" aria-label="Otros días">
+    <button type="button" id="ant" data-ant>‹ Día anterior</button>
+    <button type="button" id="hoy" data-hoy>Hoy</button>
+    <button type="button" id="sig" data-sig>Día siguiente ›</button>
+  </nav>
+</main>
+
+
+<footer class="franja pie gutter">
+  <p>¿Quieres esta taza? <span class="correo" data-correo>cafeinayotrasdrogas@gmail.com</span>
+    <button type="button" class="copiar" id="copiar" data-copiar>Copiar</button></p>
+  <a href="../">Ver la colección</a>
+</footer>
+
+<script src="datos.js"></script>
+<script src="../assets/dosis.js"></script>
+</body>
+</html>
