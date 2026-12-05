@@ -59,7 +59,8 @@
     if (cultura) { cultura.textContent = d.cultura || ""; cultura.hidden = !d.cultura; }
     $("[data-titulo]").textContent = d.titulo;
     lista($("[data-texto]"), d.texto, "p");
-    lista($("[data-fuentes]"), d.fuentes, "li");
+    var fu = $("[data-fuentes]");
+    if (fu) lista(fu, d.fuentes, "li");
 
     // Campos opcionales de las temáticas de recetas (no afectan a las demás)
     var ing = $("[data-ingredientes]");
@@ -82,7 +83,8 @@
     nota.hidden = !d.nota;
     $("[data-nota-texto]").textContent = d.nota || "";
 
-    $("[data-revision]").hidden = d.revision !== "pendiente";
+    var rev = $("[data-revision]");
+    if (rev) rev.hidden = d.revision !== "pendiente";
 
     $("[data-sig]").disabled = actual >= hoy;
     $("[data-hoy]").disabled = actual === hoy;

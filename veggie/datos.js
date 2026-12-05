@@ -2,10 +2,9 @@
   Datos de la temática Recetas veggie («Tu receta veggie de cada día»).
   - "inicio": día en que se muestra la receta 1. Cada día avanza una y,
     al acabar la lista, vuelve a empezar.
-  - "cultura" = origen y tipo de plato.
-  - Cantidades, tiempos y pasos sacados de la receta citada en "fuentes";
-    los pasos están redactados con nuestras palabras, sin añadir ingredientes.
-  - "revision": "revisado" = cotejada con la receta original enlazada.
+  - "cultura" = país o región de origen y tipo de plato.
+  - Recetas de la casa: versiones caseras de platos vegetarianos de otros
+    países, escritas por nosotros (sin fuente concreta, a petición de Ana).
 */
 window.DOSIS = {
   tema: "veggie",
@@ -13,356 +12,331 @@ window.DOSIS = {
   muestra: true,
   datos: [
     {
-      cultura: "Sevilla · Legumbres",
-      titulo: "Garbanzos con espinacas",
+      cultura: "Magreb · Huevos",
+      titulo: "Shakshuka",
       texto: [
-        "Tapa clásica de los bares de Sevilla y plato de Cuaresma. El secreto está en la majada: ajo y pan fritos, triturados con comino, cilantro, pimentón y un punto de vinagre."
+        "Huevos escalfados en una salsa espesa de tomate, pimiento rojo y comino, servidos en la misma sartén. Se come mojando pan, sin cubiertos y sin prisa."
       ],
-      raciones: "4", tiempo: "40 min", dificultad: "Fácil",
+      raciones: "2", tiempo: "35 min", dificultad: "Fácil",
       ingredientes: [
-        "500 g de garbanzos cocidos",
-        "400 g de espinacas congeladas",
+        "1 cebolla",
+        "1 pimiento rojo",
         "2 dientes de ajo",
-        "1 rebanada de pan de hogaza",
-        "5 g de comino molido",
-        "5 g de cilantro molido",
-        "5 g de pimentón dulce",
-        "Una pizca de pimienta blanca molida",
-        "60 g de salsa de tomate",
-        "30 g de vinagre de manzana",
-        "100 ml de agua",
-        "100 g de aceite de oliva virgen extra",
-        "Sal"
+        "400 g de tomate triturado",
+        "1 cucharadita de comino molido",
+        "1 cucharadita de pimentón dulce",
+        "Una pizca de guindilla o harissa (opcional)",
+        "4 huevos",
+        "3 cucharadas de aceite de oliva",
+        "Sal, pimienta y un puñado de perejil o cilantro",
+        "Pan para mojar"
       ],
       pasos: [
-        "Cuece las espinacas en una cazuela con dos dedos de agua a fuego medio, unos 15 minutos, sin dejar que se quede seca. Escúrrelas bien y pícalas.",
-        "Fríe los ajos en el aceite hasta que se doren y pásalos al vaso de la batidora. Dora el pan en el mismo aceite y añádelo al vaso con las especias, la salsa de tomate, una pizca de sal, el vinagre, el agua y la mitad del aceite. Tritura: es la majada.",
-        "Calienta el resto del aceite en una cazuela grande y saltea las espinacas un par de minutos. Añade la majada y cocina 2 minutos más.",
-        "Incorpora los garbanzos, saltea 5 minutos, prueba de sal y sirve."
-      ],
-      nota: "Tal cual es vegana. La fuente sugiere coronarla con un huevo frito si te apetece.",
-      fuentes: [
-        { texto: "Carmen Tía Alia, «Garbanzos con espinacas: la receta más fácil y tradicional del gran potaje andaluz», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-vegetarianas/garbanzos-con-espinacas-receta-tradicional" },
-        { texto: "Directo al Paladar, «Esta receta es un clásico de la Cuaresma sevillana…».", url: "https://www.directoalpaladar.com/recetas-de-legumbres/esta-receta-clasico-cuaresma-sevillana-facil-barata-rapida-lleva-legumbres-bandera" }
-      ],
-      revision: "revisado"
+        "Pica la cebolla y el pimiento en tiras finas y póchalos en el aceite, en una sartén amplia, unos 10 minutos a fuego medio.",
+        "Añade el ajo picado, el comino, el pimentón y la guindilla, y remueve un minuto sin que se quemen.",
+        "Incorpora el tomate, sala y deja que se haga unos 10-12 minutos, hasta que espese.",
+        "Haz cuatro huecos con una cuchara y casca un huevo en cada uno. Tapa y cocina a fuego suave 5-7 minutos, hasta que la clara cuaje y la yema siga líquida.",
+        "Termina con pimienta y las hierbas picadas y lleva la sartén a la mesa con el pan."
+      ]
     },
     {
-      cultura: "España · Tapa",
-      titulo: "Champiñones al ajillo",
+      cultura: "India · Legumbres",
+      titulo: "Dal de lentejas rojas",
       texto: [
-        "La tapa que nunca falla: champiñones, buen aceite, ajo y perejil. Se hacen en un cuarto de hora y se sirven muy calientes, a poder ser en cazuela de barro."
+        "Lentejas rojas cocidas hasta deshacerse en una crema amarilla con cúrcuma, y por encima el tadka: especias fritas en aceite caliente que se echan al final y chisporrotean."
       ],
       raciones: "4", tiempo: "35 min", dificultad: "Fácil",
       ingredientes: [
-        "1 kg de champiñones",
-        "100 ml de aceite de oliva virgen extra",
-        "3 dientes de ajo",
-        "10 ml de zumo de limón",
-        "Perejil fresco",
-        "Sal y pimienta",
-        "1 guindilla cayena (opcional)"
+        "250 g de lentejas rojas",
+        "1 litro de agua",
+        "1 cucharadita de cúrcuma",
+        "1 tomate",
+        "Sal",
+        "Para el tadka: 3 cucharadas de aceite o ghee, 1 cucharadita de semillas de comino, 1 cebolla pequeña, 3 dientes de ajo, 1 trozo de jengibre fresco, 1 guindilla verde y ½ cucharadita de garam masala",
+        "Cilantro fresco y zumo de limón para servir",
+        "Arroz basmati o pan naan para acompañar"
       ],
       pasos: [
-        "Cepilla los champiñones y déjalos un momento en agua fría con el zumo de limón. Acláralos y sécalos enseguida con un paño. Corta los grandes y deja enteros los pequeños.",
-        "Calienta el aceite en una sartén de fondo grueso o en una cazuela de barro y dora ligeramente el ajo laminado o picado.",
-        "Añade los champiñones, la sal y, si quieres que pique, la cayena.",
-        "Cocina 10 minutos a fuego medio y luego unos 5 minutos a fuego fuerte, removiendo para que se hagan por igual.",
-        "Sirve muy caliente con perejil picado por encima."
+        "Lava las lentejas en un colador hasta que el agua salga casi limpia.",
+        "Cuécelas en el agua con la cúrcuma y el tomate picado unos 20 minutos, removiendo de vez en cuando y quitando la espuma, hasta que se deshagan. Bátelas un poco con unas varillas y sala.",
+        "Para el tadka, calienta el aceite en una sartén pequeña y echa el comino. Cuando chisporrotee, añade la cebolla picada y dórala; después el ajo, el jengibre rallado y la guindilla, un minuto más.",
+        "Apaga el fuego, añade el garam masala y vuelca todo sobre las lentejas.",
+        "Sirve con cilantro picado, unas gotas de limón y arroz o pan."
       ],
-      fuentes: [
-        { texto: "Esther Clemente, «Receta de champiñones al ajillo: la tapa clásica que nunca falla», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/champinones-al-ajillo-receta/amp" }
-      ],
-      revision: "revisado"
+      nota: "Con aceite en vez de ghee, el plato es vegano."
     },
     {
-      cultura: "Mediterráneo · Ensalada",
-      titulo: "Ensalada de higos, queso de cabra y nueces",
+      cultura: "Perú · Entrante",
+      titulo: "Papa a la huancaína",
       texto: [
-        "Higos en cuartos sobre rúcula y brotes de espinaca, con queso de cabra desmigado, nueces y una vinagreta dulce de melaza o miel de caña. Quince minutos y ni un fuego encendido."
+        "Patatas cocidas en rodajas bajo una salsa cremosa y amarilla de queso fresco y ají amarillo, que pica poco y sabe mucho. Se sirve fría, con huevo duro y aceitunas negras."
       ],
-      raciones: "2", tiempo: "15 min", dificultad: "Fácil",
+      raciones: "4", tiempo: "40 min", dificultad: "Fácil",
       ingredientes: [
-        "8 higos",
-        "55 g de queso de cabra cremoso o de rulo",
-        "5 nueces",
-        "Rúcula y brotes de espinaca",
-        "5 ml de mostaza de Dijon",
-        "5 ml de vinagre de Módena",
-        "2,5 ml de zumo de limón",
-        "15 ml de melaza o miel de caña",
-        "45 ml de aceite de oliva virgen extra",
-        "Sal y pimienta negra molida"
+        "6 patatas medianas (mejor amarillas)",
+        "3 ajíes amarillos frescos o 3 cucharadas de pasta de ají amarillo",
+        "200 g de queso fresco",
+        "150 ml de leche evaporada",
+        "4 galletas saladas tipo cracker",
+        "½ diente de ajo",
+        "3 cucharadas de aceite vegetal",
+        "Sal",
+        "Para servir: 2 huevos duros, aceitunas negras y hojas de lechuga"
       ],
       pasos: [
-        "Para la vinagreta, mezcla en un cuenco la mostaza, el vinagre, el limón, la melaza, la sal y una pizca de pimienta. Añade el aceite poco a poco, batiendo, hasta que quede homogénea.",
-        "Lava y seca los higos con cuidado, quítales el rabito y córtalos en cuartos.",
-        "Lava y escurre la rúcula y las espinacas (trocéalas si las hojas son grandes) y trocea las nueces.",
-        "Pon las hojas en una fuente y reparte encima los higos, las nueces y el queso en trozos grandes.",
-        "Aliña con la vinagreta y rectifica de sal y pimienta."
+        "Cuece las patatas con piel en agua con sal hasta que se atraviesen con un cuchillo, unos 20-25 minutos. Déjalas templar, pélalas y córtalas en rodajas gruesas.",
+        "Si usas ají fresco, quítale semillas y venas y saltéalo con el ajo en una cucharada de aceite un par de minutos.",
+        "Tritura el ají con el ajo, el queso, la leche, las galletas, el resto del aceite y una pizca de sal hasta tener una salsa lisa. Si queda espesa, añade leche; si queda líquida, otra galleta.",
+        "Pon las hojas de lechuga en una fuente, encima las patatas y cúbrelas con la salsa.",
+        "Decora con los huevos duros en cuartos y las aceitunas."
       ],
-      nota: "Muchos quesos se cuajan con cuajo animal. Si eres estrictamente vegetariano, busca en la etiqueta «cuajo vegetal» o «coagulante microbiano».",
-      fuentes: [
-        { texto: "Liliana Fuchs, «Ensalada de higos, queso de cabra y nueces con vinagreta de melaza», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-ensaladas/ensalada-de-higos-queso-de-cabra-y-nueces-con-vinagreta-de-melaza" }
-      ],
-      revision: "revisado"
+      nota: "La pasta de ají amarillo se encuentra en tiendas latinas y en algunos supermercados. Muchos quesos frescos llevan cuajo animal: mira la etiqueta si te importa."
     },
     {
-      cultura: "La Mancha · Verduras",
-      titulo: "Pisto manchego",
+      cultura: "Italia · Arroz",
+      titulo: "Risotto de setas",
       texto: [
-        "Cebolla, pimientos, calabacín y tomate pochados sin prisa en aceite de oliva. No tiene ningún truco más que la paciencia: casi dos horas a fuego suave hasta que todo queda jugoso y sin caldo suelto."
-      ],
-      raciones: "4", tiempo: "2 h 5 min",
-      ingredientes: [
-        "2 dientes de ajo",
-        "250 g de cebolla",
-        "200 g de pimiento verde",
-        "200 g de pimiento rojo",
-        "300 g de calabacín",
-        "4 tomates",
-        "Aceite de oliva virgen extra, generoso",
-        "Sal y pimienta negra molida"
-      ],
-      pasos: [
-        "Escalda los tomates 15-20 segundos en agua hirviendo (con una cruz en la base), pásalos a agua helada, pélalos y tritúralos.",
-        "Pica fino el ajo y la cebolla. Corta el resto de verduras en dados pequeños y parecidos, cada una por separado.",
-        "Pocha el ajo y la cebolla en abundante aceite a fuego suave 15 minutos.",
-        "Añade los pimientos y pocha 15 minutos más.",
-        "Incorpora el calabacín y el tomate, sazona, tapa y deja pochar al menos hora y media.",
-        "Destapa, sube un poco el fuego y cuece unos 15 minutos más, hasta que se evapore el agua. Sirve enseguida."
-      ],
-      fuentes: [
-        { texto: "Carmen Tía Alia, «Pisto manchego, la receta tradicional para aprovechar al máximo la cosecha de la huerta», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-verduras-y-hortalizas/pisto-manchego-receta" }
-      ],
-      revision: "revisado"
-    },
-    {
-      cultura: "España · Verduras",
-      titulo: "Alcachofas confitadas",
-      texto: [
-        "Alcachofas cubiertas de aceite de oliva y cocinadas a muy baja temperatura durante horas, hasta que se deshacen en la boca. Se guardan en la nevera en su propio aceite."
-      ],
-      raciones: "2", tiempo: "De 2 a 3 h",
-      ingredientes: [
-        "8 alcachofas",
-        "1 litro de aceite de oliva virgen extra",
-        "2 dientes de ajo",
-        "1 hoja de laurel"
-      ],
-      pasos: [
-        "Limpia las alcachofas: corta y pela el tallo, quita las hojas duras de fuera, corta las puntas, repasa la base con un cuchillo y pártelas por la mitad.",
-        "Ponlas en una cazuela con el ajo y el laurel y cúbrelas con el aceite.",
-        "Lleva el aceite a 65 °C a fuego muy bajo (mejor con termómetro; sin él, que esté caliente pero sin hervir nunca) y mantenlo así unas 3 horas. Si se calienta de más, aparta la cazuela unos minutos.",
-        "Versión más rápida: hasta 80 °C como máximo durante unas 2 horas, probando media hora antes del final.",
-        "Deja enfriar el aceite, vuelve a cubrir con él las alcachofas y guárdalas en la nevera. Escúrrelas bien antes de servir."
-      ],
-      nota: "La receta original incluye ajo y laurel pero no dice en qué momento se añaden; aquí los ponemos desde el principio, con el aceite.",
-      fuentes: [
-        { texto: "Carmen Tía Alia, «Alcachofas confitadas que se deshacen en la boca: receta en olla de cocción lenta (y también de forma tradicional)», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/alcachofas-confitadas-que-se-deshacen-boca-receta-olla-coccion-lenta-tambien-forma-tradicional" }
-      ],
-      revision: "revisado"
-    },
-    {
-      cultura: "Liguria · Salsa",
-      titulo: "Pesto genovés al mortero",
-      texto: [
-        "La receta que difunde el Consorzio del Pesto Genovese: albahaca, ajo, piñones, sal gorda, dos quesos curados y aceite, trabajados en mortero. Da para aliñar unos 600 g de pasta."
-      ],
-      raciones: "Para 600 g de pasta",
-      ingredientes: [
-        "50 g de albahaca de hoja pequeña (Basilico Genovese DOP)",
-        "Medio vaso de aceite de oliva virgen extra, mejor de la Riviera ligur",
-        "6 cucharadas de Parmigiano Reggiano DOP rallado (o Grana Padano)",
-        "2 cucharadas de pecorino sardo (Fiore Sardo) rallado",
-        "2 dientes de ajo",
-        "1 cucharada de piñones",
-        "Unos granos de sal gorda"
-      ],
-      pasos: [
-        "Lava la albahaca en agua fría y sécala sobre un paño.",
-        "En el mortero, machaca el ajo (un diente por cada 30 hojas de albahaca) con unos granos de sal hasta hacer una crema.",
-        "Añade los piñones y sigue machacando.",
-        "Ve añadiendo la albahaca poco a poco, con un movimiento circular suave que rompa las hojas sin aplastarlas.",
-        "Incorpora los dos quesos.",
-        "Termina añadiendo el aceite en hilo. Si queda muy espeso, alárgalo con un poco del agua caliente de cocer la pasta."
-      ],
-      nota: "El Parmigiano Reggiano y el Fiore Sardo se elaboran con cuajo animal, así que la receta tradicional no es estrictamente vegetariana. Con quesos de cuajo vegetal queda muy rica, aunque ya no es la receta del Consorzio.",
-      fuentes: [
-        { texto: "Consorzio del Pesto Genovese, «Pesto Genovese, the authentic Basil Pesto sauce recipe», Mangiare in Liguria.", url: "https://www.mangiareinliguria.it/pesto-genovese/pesto-genovese-recipe" },
-        { texto: "Camera di Commercio di Genova, «Pesto genovese al mortaio» (Il Genovese, Giornata Mondiale dell'Alimentazione 2021).", url: "https://www.ge.camcom.gov.it/it/promuovi/prodotti-tipici/eventi-e-notizie-prodotti-tipici-1/16-ottobre-2021-giornata-mondiale-dellalimentazione-gma-fao/le-ricette-sostenibili-genova-gourmet/il-genovese-pesto-al-mortaio" }
-      ],
-      revision: "revisado"
-    },
-    {
-      cultura: "España · Huevos",
-      titulo: "Tortilla de patatas con cebolla",
-      texto: [
-        "Patata confitada despacio en aceite, cebolla pochada a fuego muy bajo y seis huevos. Esta es la versión con cebolla."
+        "Arroz de grano redondo que suelta su almidón poco a poco, cazo a cazo de caldo, hasta quedar cremoso y suelto a la vez. Las setas secas dan el fondo; las frescas, la textura."
       ],
       raciones: "4", tiempo: "45 min", dificultad: "Media",
       ingredientes: [
-        "700 g de patatas",
-        "300 g de cebolla",
-        "6 huevos",
-        "Aceite de oliva abundante",
-        "Sal"
+        "320 g de arroz arborio o carnaroli",
+        "300 g de setas frescas variadas (champiñón, shiitake, ostra…)",
+        "15 g de boletus secos",
+        "1,2 litros de caldo de verduras caliente",
+        "1 cebolla pequeña o 2 chalotas",
+        "1 diente de ajo",
+        "100 ml de vino blanco seco",
+        "40 g de mantequilla",
+        "60 g de queso parmesano rallado (o un curado de cuajo vegetal)",
+        "Aceite de oliva, sal, pimienta y perejil"
       ],
       pasos: [
-        "Pela la cebolla, córtala en juliana y póchala en una sartén a fuego muy bajo unos 30 minutos, removiendo de vez en cuando: debe ablandarse sin dorarse.",
-        "Mientras, pela las patatas, córtalas en láminas finas e iguales y déjalas 15 minutos en agua.",
-        "Pon abundante aceite en una sartén y añade las patatas antes de que se caliente. Fríelas muy despacio para que se confiten; a los 10 minutos puedes subir el fuego para dorar algunas.",
-        "Escurre bien las patatas y la cebolla y júntalas en un bol grande. Bate los huevos, viértelos encima y mezcla con un tenedor.",
-        "Cuaja la tortilla en una sartén con una cucharada de aceite, 3 o 4 minutos por cada lado, dándole la vuelta cuando la base esté hecha."
+        "Hidrata los boletus 20 minutos en un vaso de agua caliente. Escúrrelos, pícalos y cuela el agua para añadirla al caldo.",
+        "Saltea las setas frescas troceadas en una sartén con aceite y ajo a fuego fuerte, sala y reserva.",
+        "En una cazuela, pocha la cebolla picada con un poco de aceite y la mitad de la mantequilla. Añade el arroz y tuéstalo un par de minutos, removiendo.",
+        "Moja con el vino y deja que se evapore. Añade los boletus y empieza a echar el caldo de cazo en cazo, removiendo a menudo y esperando a que se absorba antes de añadir más, unos 16-18 minutos.",
+        "Cuando el arroz esté al dente, incorpora las setas salteadas, aparta del fuego y añade el resto de la mantequilla y el queso. Remueve con energía, tapa 2 minutos y sirve con pimienta y perejil."
       ],
-      fuentes: [
-        { texto: "Pakus, «Tortilla de patatas con cebolla: receta tradicional española paso a paso», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/empezando-en-la-cocina-receta-de-tortilla-de-patatas-con-cebolla" }
-      ],
-      revision: "revisado"
+      nota: "El parmesano tradicional se hace con cuajo animal; hay quesos curados de cuajo vegetal que funcionan igual de bien."
     },
     {
-      cultura: "Cataluña · Verduras asadas",
-      titulo: "Escalivada",
+      cultura: "Japón · Verduras",
+      titulo: "Berenjena con miso (nasu dengaku)",
       texto: [
-        "Berenjena, pimiento rojo, cebolla, tomate y una cabeza de ajos, asados enteros, pelados y aliñados con su propio jugo. Tradicionalmente se asa en las brasas; esta versión se hace al horno."
+        "Mitades de berenjena asadas hasta quedar como mantequilla, glaseadas con miso dulce y gratinadas un minuto. Un plato pequeño de izakaya con muchísimo sabor."
       ],
-      raciones: "4", tiempo: "2 h 15 min", dificultad: "Fácil",
+      raciones: "2", tiempo: "30 min", dificultad: "Fácil",
+      ingredientes: [
+        "2 berenjenas medianas",
+        "2 cucharadas de aceite neutro",
+        "3 cucharadas de miso (blanco o rojo)",
+        "1 cucharada de mirin",
+        "1 cucharada de sake (o agua)",
+        "1 cucharada de azúcar",
+        "Semillas de sésamo y cebolleta para servir"
+      ],
+      pasos: [
+        "Parte las berenjenas por la mitad a lo largo y haz cortes en rombo en la pulpa, sin llegar a la piel.",
+        "Píntalas con el aceite y ásalas boca abajo en una sartén tapada a fuego medio, o en el horno a 200 °C, unos 15-20 minutos, hasta que estén muy tiernas.",
+        "Mientras, mezcla en un cazo el miso, el mirin, el sake y el azúcar, y caliéntalo un minuto removiendo hasta que brille.",
+        "Unta la pulpa de las berenjenas con la salsa y gratínalas 2-3 minutos en el grill, vigilando que no se quemen.",
+        "Sirve con sésamo y cebolleta picada."
+      ],
+      nota: "Es vegana tal cual."
+    },
+    {
+      cultura: "México · Desayuno",
+      titulo: "Chilaquiles rojos",
+      texto: [
+        "Totopos de tortilla bañados en una salsa de tomate y chile guajillo justo antes de servir, para que queden entre crujientes y blanditos. Con crema, queso, cebolla y, si quieres, un huevo encima."
+      ],
+      raciones: "3", tiempo: "30 min", dificultad: "Fácil",
+      ingredientes: [
+        "8 tortillas de maíz (mejor del día anterior)",
+        "Aceite para freír",
+        "3 chiles guajillo secos",
+        "3 tomates maduros",
+        "¼ de cebolla y 1 diente de ajo",
+        "200 ml de caldo de verduras o agua",
+        "Sal",
+        "Para servir: crema agria o nata ácida, queso fresco desmenuzado, aros de cebolla morada, cilantro y aguacate",
+        "Huevos fritos (opcional)"
+      ],
+      pasos: [
+        "Corta las tortillas en triángulos y fríelas en aceite caliente hasta que estén doradas y crujientes. Escúrrelas sobre papel y sálalas. También puedes hornearlas a 200 °C con un poco de aceite.",
+        "Quita tallos y semillas a los chiles y tuéstalos unos segundos por cada lado en una sartén seca. Remójalos 10 minutos en agua caliente.",
+        "Tritura los chiles escurridos con los tomates, la cebolla, el ajo y el caldo.",
+        "Fríe la salsa en una cazuela con una cucharada de aceite y deja que hierva suave 8-10 minutos. Sala.",
+        "Echa los totopos en la salsa, mezcla un minuto y sirve enseguida con la crema, el queso, la cebolla, el cilantro, el aguacate y el huevo."
+      ]
+    },
+    {
+      cultura: "Turquía · Verduras",
+      titulo: "Imam bayıldı",
+      texto: [
+        "Berenjenas enteras abiertas como un barco y rellenas de cebolla, tomate y ajo pochados en mucho aceite de oliva. Su nombre significa «el imán se desmayó». Se sirve templada o fría."
+      ],
+      raciones: "4", tiempo: "1 h 15 min", dificultad: "Media",
+      ingredientes: [
+        "4 berenjenas medianas y alargadas",
+        "2 cebollas",
+        "4 dientes de ajo",
+        "2 tomates maduros",
+        "1 pimiento verde",
+        "100 ml de aceite de oliva (y algo más para freír)",
+        "1 cucharadita de azúcar",
+        "Sal y un buen puñado de perejil",
+        "150 ml de agua caliente"
+      ],
+      pasos: [
+        "Pela las berenjenas a tiras, dejándolas a rayas. Ponlas 20 minutos en agua con sal, escúrrelas y sécalas bien.",
+        "Fríelas enteras en aceite, girándolas, hasta que se doren y empiecen a ablandarse. Colócalas en una fuente de horno.",
+        "En una sartén, pocha con los 100 ml de aceite la cebolla en juliana y el pimiento unos 10 minutos. Añade el ajo laminado, el tomate pelado y picado, el azúcar y la sal, y cocina 5 minutos más. Apaga y añade el perejil picado.",
+        "Abre cada berenjena con un corte a lo largo, sin llegar a los extremos, y rellénalas con el sofrito.",
+        "Riega la fuente con el agua caliente, tapa con papel de aluminio y hornea a 180 °C unos 40 minutos. Deja templar antes de servir."
+      ],
+      nota: "Es vegana. Está aún mejor al día siguiente, a temperatura ambiente."
+    },
+    {
+      cultura: "Líbano · Ensalada",
+      titulo: "Fattoush",
+      texto: [
+        "La ensalada de aprovechamiento del pan de pita del día anterior: tostado y crujiente, mezclado con verduras frescas, menta y un aliño ácido de limón y zumaque."
+      ],
+      raciones: "4", tiempo: "25 min", dificultad: "Fácil",
+      ingredientes: [
+        "2 panes de pita",
+        "1 lechuga romana",
+        "2 tomates",
+        "1 pepino",
+        "6 rabanitos",
+        "3 cebolletas",
+        "1 pimiento verde pequeño",
+        "Un buen puñado de perejil y otro de menta fresca",
+        "Para el aliño: 5 cucharadas de aceite de oliva, el zumo de 1 limón, 1 diente de ajo machacado, 1 cucharada de zumaque y sal",
+        "1 cucharada de melaza de granada (opcional)"
+      ],
+      pasos: [
+        "Abre las pitas, córtalas en trozos, úntalas con un poco de aceite y tuéstalas en el horno a 200 °C 8-10 minutos, hasta que estén doradas y crujientes.",
+        "Trocea la lechuga y corta el tomate, el pepino, los rabanitos, la cebolleta y el pimiento en trozos pequeños. Pica las hierbas.",
+        "Bate el aceite, el limón, el ajo, el zumaque, la sal y la melaza de granada.",
+        "Mezcla las verduras con las hierbas y el aliño, añade el pan justo antes de servir para que no se ablande y espolvorea un poco más de zumaque."
+      ],
+      nota: "El zumaque es una especia granate y ácida que se vende molida en tiendas de especias y de productos de Oriente Medio. Sin él, añade más limón."
+    },
+    {
+      cultura: "Grecia · Horno",
+      titulo: "Spanakopita",
+      texto: [
+        "Pastel de capas finísimas de masa filo, crujientes y doradas, con un relleno de espinacas, feta, cebolleta y eneldo. Se come caliente o a temperatura ambiente."
+      ],
+      raciones: "6", tiempo: "1 h 10 min", dificultad: "Media",
+      ingredientes: [
+        "1 kg de espinacas frescas (o 600 g congeladas)",
+        "1 manojo de cebolletas",
+        "1 manojo de eneldo fresco y otro de perejil",
+        "250 g de queso feta",
+        "2 huevos",
+        "Nuez moscada, pimienta y una pizca de sal",
+        "1 paquete de masa filo (unas 12 láminas)",
+        "100 ml de aceite de oliva o mantequilla derretida"
+      ],
+      pasos: [
+        "Lava las espinacas, trocéalas y saltéalas en tandas en una cazuela grande hasta que se reduzcan. Escúrrelas apretando bien para quitarles toda el agua.",
+        "Pocha la cebolleta picada en un poco de aceite 5 minutos y mézclala con las espinacas, las hierbas picadas, el feta desmenuzado, los huevos batidos, la nuez moscada y la pimienta. Prueba antes de salar, porque el feta ya es salado.",
+        "Pinta un molde de unos 20 × 30 cm y coloca la mitad de las láminas de filo una a una, pintando cada capa con aceite y dejando que sobresalgan por los bordes.",
+        "Extiende el relleno, dobla los bordes hacia dentro y cubre con el resto de láminas, pintadas igual. Marca las porciones con un cuchillo y salpica la superficie con unas gotas de agua.",
+        "Hornea a 180 °C unos 45 minutos, hasta que esté bien dorada. Deja reposar 10 minutos antes de cortar."
+      ],
+      nota: "Tapa la masa filo con un paño húmedo mientras trabajas, porque se seca y se rompe enseguida."
+    },
+    {
+      cultura: "Corea · Arroz",
+      titulo: "Bibimbap de verduras",
+      texto: [
+        "Un bol de arroz con verduras salteadas por separado, cada una en su montoncito, un huevo frito encima y salsa de gochujang. Se mezcla todo en la mesa justo antes de comer."
+      ],
+      raciones: "2", tiempo: "45 min", dificultad: "Media",
+      ingredientes: [
+        "300 g de arroz de grano corto cocido",
+        "1 zanahoria",
+        "1 calabacín pequeño",
+        "150 g de espinacas",
+        "150 g de brotes de soja",
+        "150 g de setas shiitake o champiñones",
+        "2 huevos",
+        "Aceite de sésamo, aceite neutro, salsa de soja, ajo y sal",
+        "Para la salsa: 2 cucharadas de gochujang, 1 cucharada de aceite de sésamo, 1 cucharadita de azúcar, 1 cucharadita de vinagre de arroz y 1 cucharada de agua",
+        "Semillas de sésamo"
+      ],
+      pasos: [
+        "Mezcla los ingredientes de la salsa y reserva.",
+        "Escalda las espinacas y los brotes de soja por separado 1 minuto en agua hirviendo, escúrrelos y alíñalos cada uno con unas gotas de aceite de sésamo, un poco de ajo rallado y sal.",
+        "Corta la zanahoria y el calabacín en bastones finos y saltéalos por separado con un poco de aceite neutro y sal. Saltea las setas en láminas con un chorrito de salsa de soja.",
+        "Fríe los huevos dejando la yema líquida.",
+        "Reparte el arroz caliente en dos boles, coloca encima las verduras en montoncitos, el huevo en el centro, sésamo y una cucharada de salsa. Mezcla todo antes de comer."
+      ],
+      nota: "Si tienes un bol de piedra o una cazuela de hierro, calienta en ella el arroz con aceite de sésamo hasta que se forme costra por debajo: es el dolsot bibimbap."
+    },
+    {
+      cultura: "Francia · Verduras",
+      titulo: "Ratatouille",
+      texto: [
+        "El guiso de verano de la Provenza: berenjena, calabacín, pimiento, cebolla y tomate con ajo y hierbas, cocinados despacio en aceite de oliva. Mejora de un día para otro."
+      ],
+      raciones: "4", tiempo: "1 h 15 min", dificultad: "Fácil",
       ingredientes: [
         "1 berenjena",
-        "1 pimiento rojo",
-        "2 cebollas",
-        "3 tomates",
-        "1 cabeza de ajos",
-        "Aceite de oliva virgen extra",
-        "Sal gorda"
+        "2 calabacines",
+        "1 pimiento rojo y 1 amarillo",
+        "1 cebolla grande",
+        "3 dientes de ajo",
+        "4 tomates maduros (o 400 g de tomate triturado)",
+        "6 cucharadas de aceite de oliva",
+        "1 ramita de tomillo, 1 hoja de laurel y unas hojas de albahaca",
+        "Sal y pimienta"
       ],
       pasos: [
-        "Lava y seca la berenjena, el pimiento y los tomates. Quita la capa exterior a las cebollas y a los ajos. Pincha la berenjena con un cuchillo para que no reviente.",
-        "Pon todo menos los tomates en una bandeja, riega con aceite y hornea 1 hora a 170 °C (horno precalentado).",
-        "Da la vuelta a las verduras, añade los tomates y hornea 30 minutos más. Los tiempos dependen del tamaño, sobre todo de las cebollas.",
-        "Comprueba que todo está tierno y deja enfriar. Pela el pimiento y la berenjena y quítales las semillas.",
-        "Quita las capas de fuera de la cebolla y córtala. Saca los ajos asados de su piel apretando.",
-        "Coloca todo en una fuente con una pizca de sal gorda y el jugo del asado. Sirve frío o templado."
+        "Corta la berenjena, los calabacines y los pimientos en dados de unos 2 cm, y la cebolla en trozos algo más pequeños.",
+        "Saltea por separado, en un poco de aceite y a fuego vivo, la berenjena, el calabacín y el pimiento, hasta que tomen color. Sala cada tanda y resérvalas.",
+        "En una cazuela, pocha la cebolla con el resto del aceite 10 minutos, añade el ajo picado y luego el tomate pelado y troceado, el tomillo y el laurel. Cocina 10 minutos.",
+        "Incorpora todas las verduras, tapa y deja a fuego muy suave unos 40 minutos, removiendo con cuidado de vez en cuando.",
+        "Rectifica de sal y pimienta, retira el laurel y el tomillo y añade la albahaca rota con las manos. Sirve caliente, templada o fría."
       ],
-      nota: "Hay quien le añade bacalao desmigado o anchoas; esta es la versión solo de verduras, que es la base de la receta.",
-      fuentes: [
-        { texto: "Carmen Tía Alia, «Receta de escalivada: el gran plato de verduras de la cocina catalana», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-de-escalivada" }
-      ],
-      revision: "revisado"
+      nota: "Es vegana. Saltear cada verdura por separado es lo que hace que no acabe en puré."
     },
     {
-      cultura: "Córdoba · Crema fría",
-      titulo: "Salmorejo cordobés",
+      cultura: "Marruecos · Guiso",
+      titulo: "Tajín de verduras con garbanzos",
       texto: [
-        "Tomate, pan, aceite, ajo y sal. Cinco ingredientes y una batidora para una crema espesa, naranja, que aguanta encima la guarnición sin hundirla."
+        "Verduras de raíz y calabaza guisadas despacio con garbanzos, especias cálidas y orejones, que se deshacen en una salsa dulce y especiada. Con cuscús o con pan."
       ],
-      raciones: "6", tiempo: "45 min", dificultad: "Fácil",
+      raciones: "4", tiempo: "1 h", dificultad: "Fácil",
       ingredientes: [
-        "1 kg de tomates",
-        "200 g de pan de hogaza (mejor telera cordobesa)",
-        "150 ml de aceite de oliva virgen extra",
-        "1 diente de ajo",
-        "Sal",
-        "Para servir: huevo duro picado y unas gotas de aceite"
+        "1 cebolla",
+        "2 dientes de ajo",
+        "1 trozo de jengibre fresco",
+        "2 zanahorias",
+        "300 g de calabaza",
+        "1 calabacín",
+        "2 patatas pequeñas",
+        "400 g de garbanzos cocidos",
+        "200 g de tomate triturado",
+        "8 orejones de albaricoque",
+        "1 cucharadita de comino, 1 de cúrcuma, 1 de canela y 1 de pimentón dulce",
+        "400 ml de caldo de verduras",
+        "4 cucharadas de aceite de oliva",
+        "Sal, cilantro fresco y almendras tostadas para servir"
       ],
       pasos: [
-        "Lava los tomates, quítales el pedúnculo y tritúralos. No hace falta pelarlos ni quitarles las semillas si después pasas el puré por un colador fino.",
-        "Pon el pan en un bol, cúbrelo con el puré de tomate y déjalo empapar unos 10 minutos.",
-        "Añade el ajo y tritura hasta tener una crema espesa. Según lo jugosos que sean los tomates, ajusta la cantidad de pan.",
-        "Añade el aceite y la sal y vuelve a triturar hasta que quede uniforme, naranja y lo bastante espeso para sostener la guarnición.",
-        "Sirve frío con huevo duro picado y unas gotas de aceite."
+        "Pocha la cebolla picada en el aceite, en un tajín o una cazuela de fondo grueso, unos 8 minutos. Añade el ajo y el jengibre rallados y las especias, y remueve un minuto.",
+        "Incorpora el tomate y cocina 5 minutos.",
+        "Añade la zanahoria y la patata en trozos grandes y el caldo. Tapa y cuece a fuego suave 15 minutos.",
+        "Agrega la calabaza y el calabacín en trozos, los garbanzos escurridos y los orejones. Sala, tapa y deja 20 minutos más, hasta que todo esté tierno y la salsa haya espesado.",
+        "Sirve con cilantro picado y almendras tostadas por encima, acompañado de cuscús o pan."
       ],
-      nota: "La guarnición tradicional lleva también virutas de jamón; para la versión vegetariana se deja solo el huevo y el aceite.",
-      fuentes: [
-        { texto: "Pakus, «Receta de salmorejo cordobés tradicional: cómo hacerlo para que te quede perfecto», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/receta-de-salmorejo-cordobes-tradicional" }
-      ],
-      revision: "revisado"
-    },
-    {
-      cultura: "Andalucía · Tapa",
-      titulo: "Berenjenas fritas con miel",
-      texto: [
-        "Bastones de berenjena con una capa finísima de harina, fritos en aceite muy caliente y regados con miel en el último momento. Tradicionalmente, con miel de caña."
-      ],
-      raciones: "Para 2 berenjenas", tiempo: "1 h (casi todo en remojo)", dificultad: "Media",
-      ingredientes: [
-        "2 berenjenas",
-        "250 ml de agua con gas",
-        "50 g de harina de trigo",
-        "80 ml de miel (tradicionalmente, miel de caña)",
-        "150 ml de aceite de oliva virgen extra para freír",
-        "Sal"
-      ],
-      pasos: [
-        "Lava las berenjenas y córtalas en bastones.",
-        "Ponlas en remojo en agua con sal y remueve para quitarles el amargor.",
-        "Escúrrelas y déjalas en el agua con gas unos 30-40 minutos.",
-        "Escúrrelas y pásalas por harina, sacudiendo para que quede solo una capa fina.",
-        "Fríelas en abundante aceite muy caliente, en tandas pequeñas para que no baje la temperatura.",
-        "Sírvelas al momento, sin escurrir, con la miel por encima o aparte para que cada uno se sirva."
-      ],
-      nota: "La miel de abeja no es vegana. La miel de caña, en cambio, no viene de las abejas sino de la caña de azúcar; en Frigiliana (Málaga) sigue en activo la fábrica de miel de caña Nuestra Señora del Carmen.",
-      fuentes: [
-        { texto: "Maria Llanos, «Berenjenas fritas con miel: receta fácil para que te salga como en los restaurantes andaluces, bien crujientes», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-aperitivos/berenjenas-con-miel-receta" },
-        { texto: "Directo al Paladar, «A una hora de Málaga, este pueblo blanco es la escapada de primavera perfecta (y tiene una fábrica única en Europa)».", url: "https://www.directoalpaladar.com/viajes/a-hora-malaga-este-pueblo-blanco-escapada-primavera-perfecta-tiene-fabrica-unica-europa/amp" }
-      ],
-      revision: "revisado"
-    },
-    {
-      cultura: "La Mancha · Ensalada templada",
-      titulo: "Asadillo manchego",
-      texto: [
-        "Pimientos rojos y verdes asados, pelados en tiras y envueltos en la pulpa de un tomate muy maduro, aliñados con su propio jugo, aceite y vinagre de Jerez."
-      ],
-      raciones: "4", tiempo: "1 h 45 min (1 h de reposo)", dificultad: "Fácil",
-      ingredientes: [
-        "2 pimientos rojos de asar",
-        "2 pimientos verdes (italianos, o uno ancho)",
-        "1 tomate muy maduro",
-        "Aceite de oliva virgen extra",
-        "Vinagre de Jerez",
-        "Sal",
-        "1 diente de ajo y comino molido (opcionales)"
-      ],
-      pasos: [
-        "Limpia los pimientos y ponlos en una fuente de horno con el tomate. Riega con aceite y hornea a 190 °C 40 minutos, dándoles la vuelta a mitad.",
-        "Saca los pimientos y el tomate y cuela el jugo del asado: será la base del aliño.",
-        "Mete los pimientos en un recipiente cerrado o en una bolsa durante una hora, hasta que se enfríen; así la piel sale sola.",
-        "Pela los pimientos y córtalos en tiras no muy finas. Pela y despepita el tomate, aplástalo y mézclalo con los pimientos.",
-        "Bate el jugo reservado con aceite y vinagre al gusto, aliña y sala. Si quieres, añade un ajo majado y comino."
-      ],
-      fuentes: [
-        { texto: "Pakus, «Receta de asadillo manchego, la guarnición ideal para carnes y pescados», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-ensalada-pimientos-asados-asadillo-manchego-guarnicion-ideal-para-carnes-pescados" }
-      ],
-      revision: "revisado"
-    },
-    {
-      cultura: "Málaga · Sopa fría",
-      titulo: "Ajoblanco malagueño",
-      texto: [
-        "Almendra cruda, pan del día anterior, ajo, aceite, vinagre y agua fría, emulsionados como una mayonesa. Se sirve muy frío, con uvas blancas."
-      ],
-      raciones: "4", tiempo: "15 min", dificultad: "Fácil",
-      ingredientes: [
-        "150 g de miga de pan del día anterior",
-        "500 ml de agua fría",
-        "100 g de almendras crudas",
-        "100 ml de aceite de oliva virgen extra (y unas gotas para servir)",
-        "1 diente de ajo",
-        "2 cucharadas de vinagre",
-        "Sal",
-        "Para servir: uvas blancas peladas y sin pepitas (y, si quieres, bolitas de melón)"
-      ],
-      pasos: [
-        "Trocea el pan y déjalo unos minutos en el agua fría hasta que se empape bien.",
-        "Tritura el pan con su agua, las almendras, el ajo, el vinagre y la sal hasta que quede muy fino.",
-        "Con la batidora en marcha, añade el aceite poco a poco para que emulsione, como una mayonesa.",
-        "Guárdalo en la nevera y sírvelo muy frío, con unas gotas de aceite y las uvas por encima."
-      ],
-      fuentes: [
-        { texto: "Maria Jose, «Receta del clásico ajoblanco: el padre de todos los gazpachos», Directo al Paladar.", url: "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/ajoblanco-malagueno-receta" }
-      ],
-      revision: "revisado"
+      nota: "Es vegana."
     }
   ]
 };
