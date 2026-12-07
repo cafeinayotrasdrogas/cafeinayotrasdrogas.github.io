@@ -2,7 +2,8 @@
    con grano suave y un sol naciente sobre colinas que suben como una gráfica. */
 :root {
   --papel: #f8efdf; --papel-2: #fdf8ef; --tinta: #3a2e2a; --tinta-2: #6d5a4f; --tenue: #e3cfb3; --cuadro: rgba(233, 120, 90, .05);
-  --terra: #e2704f; --agua: #6f9873; --sol: #f2b33d; --cielo: #a9cbd6;
+  --terra: #d9775c; --agua: #6f9a86; --sol: #efc068; --cielo: #a9cbd6; --ciruela: #584654;
+  --pastel-verde: #a8cfb4; --pastel-coral: #efa58f; --pastel-lila: #c9b8d9;
   --f-texto: "Fraunces", "Georgia", serif;
   --f-rotulo: "DM Sans", "Helvetica Neue", sans-serif;
   color-scheme: light;
@@ -34,16 +35,17 @@ body {
 .sol { width: min(170px, 46vw); height: auto; overflow: visible; margin-bottom: .6rem; }
 .sol .rayos path { stroke: var(--sol); stroke-width: 4; stroke-linecap: round; fill: none; }
 .sol .disco { fill: var(--sol); }
-.sol .cielo { fill: #fbe9cf; }
+.sol .cielo { fill: #fbeee0; }
+.sol .lila { fill: var(--pastel-lila); opacity: .55; }
 .sol .aro { fill: none; stroke: var(--tenue); stroke-width: 1.5; }
-.sol .c1 { fill: var(--agua); opacity: .85; }
-.sol .c2 { fill: var(--terra); opacity: .9; }
+.sol .c1 { fill: var(--pastel-verde); opacity: .9; }
+.sol .c2 { fill: var(--pastel-coral); opacity: .92; }
 .sol .linea { fill: none; stroke: var(--papel-2); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 3 4; }
 .sol .punto { fill: var(--papel-2); }
 @media (prefers-reduced-motion: no-preference) { .sol .rayos { transform-origin: 100px 116px; animation: gira 60s linear infinite; } }
 @keyframes gira { to { transform: rotate(360deg); } }
 .dosis-de { margin: 0; font-family: var(--f-rotulo); font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--tinta-2); }
-.tema { margin: 0; font-weight: 500; font-style: italic; color: var(--terra); font-size: clamp(2.3rem, 9vw, 3.6rem); line-height: 1.05; text-wrap: balance; }
+.tema { margin: 0; font-weight: 500; font-style: italic; color: var(--ciruela); font-size: clamp(2.3rem, 9vw, 3.6rem); line-height: 1.05; text-wrap: balance; }
 .trazo { width: 4.2rem; height: 3px; margin-top: .7rem; background: linear-gradient(90deg, var(--sol), var(--terra)); border-radius: 3px; }
 
 .dato { position: relative; width: 100%; max-width: 40rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem; background: var(--papel-2);
