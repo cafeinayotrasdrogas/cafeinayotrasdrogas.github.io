@@ -1,0 +1,96 @@
+/* Diario para conocerte · cuaderno íntimo en gouache cálido: papel crema rosado,
+   tinta azul profundo, acentos terracota y salvia, y página pautada como un diario. */
+:root {
+  --papel: #f6ede4; --papel-2: #fdf8f2; --tinta: #2e3452; --tinta-2: #5d6080; --tenue: #dcc9bb; --pauta: rgba(93, 96, 128, .13);
+  --terra: #c46f5e; --rosa: #e7b9aa; --salvia: #7f9a84;
+  --f-texto: "Cormorant Garamond", "Garamond", "Georgia", serif;
+  --f-rotulo: "Josefin Sans", "Futura", "Helvetica Neue", sans-serif;
+  --f-mano: "Caveat", "Segoe Print", cursive;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(231, 185, 170, .45), transparent 42%),
+    radial-gradient(ellipse at 100% 100%, rgba(127, 154, 132, .18), transparent 45%),
+    var(--papel);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.22rem; line-height: 1.6;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--terra); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); border-radius: 999px; padding: .15rem .65rem; letter-spacing: .18em; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3rem; }
+.cabecera { display: grid; justify-items: center; gap: .2rem; text-align: center; }
+.cuaderno { width: min(190px, 52vw); height: auto; overflow: visible; margin-bottom: .6rem; }
+.cuaderno .luna { fill: var(--rosa); }
+.cuaderno .estrella { fill: var(--terra); opacity: .8; }
+.cuaderno .pajaro { fill: none; stroke: var(--tinta-2); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.cuaderno .hoja { fill: var(--papel-2); stroke: var(--tinta); stroke-width: 1.4; stroke-linejoin: round; }
+.cuaderno .raya { fill: none; stroke: var(--salvia); stroke-width: 1; stroke-linecap: round; opacity: .8; }
+.cuaderno .lomo { stroke: var(--tinta); stroke-width: 1.4; }
+.cuaderno .cinta { fill: var(--terra); }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--tinta-2); }
+.tema { margin: -.1em 0 0; font-weight: 500; font-style: italic; font-size: clamp(4rem, 18vw, 6rem); line-height: 1; color: var(--tinta); }
+.entradilla { margin: .3rem 0 0; font-style: italic; color: var(--tinta-2); font-size: 1.15rem; text-wrap: balance; }
+.trazo { width: 4.2rem; height: 2px; margin-top: .8rem; background: var(--terra); border-radius: 2px; transform: rotate(-2deg); }
+
+/* Ficha del día: hoja de diario pautada, con margen terracota */
+.dato, .pagina { position: relative; width: 100%; max-width: 40rem; background-color: var(--papel-2);
+  border: 1px solid var(--tenue); border-radius: 4px 10px 10px 4px; box-shadow: 0 1px 0 var(--tenue), 0 18px 34px -22px rgba(46, 52, 82, .45); }
+.dato { padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem clamp(1.8rem, 7vw, 3.2rem); }
+.dato::before, .pagina::before { content: ""; position: absolute; top: 0; bottom: 0; left: clamp(1rem, 4.2vw, 2rem); width: 1px; background: rgba(196, 111, 94, .45); }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--terra); }
+.cultura { margin: 1.3rem 0 .2rem; font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--salvia); }
+.dato h2 { margin: .2rem 0 .9rem; font-weight: 500; font-style: italic; font-size: clamp(1.8rem, 6.4vw, 2.4rem); line-height: 1.12; text-wrap: balance; }
+.texto p { margin: 0 0 .9rem; }
+.texto p:last-child { margin-bottom: 0; }
+.nota { display: grid; gap: .2rem; margin: 1.1rem 0; padding: .8rem 1rem; border-radius: 6px; background: rgba(231, 185, 170, .22); font-size: 1.08rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 400; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--terra); }
+.fuentes { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes[hidden], .nota[hidden], .pagina[hidden] { display: none; }
+.fuentes h3 { margin: 0 0 .4rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: 1.02rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.fuentes li::marker { color: var(--salvia); }
+.fuentes a { color: var(--terra); }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+
+/* Tu página: pautada, letra a mano */
+.pagina { padding: 1.2rem clamp(1.1rem, 5vw, 2.4rem) 1.2rem clamp(1.8rem, 7vw, 3.2rem); }
+.pagina h2 { margin: 0 0 .3rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.pagina textarea { display: block; width: 100%; resize: vertical; border: 0; outline: 0; padding: 0; margin: 0;
+  font-family: var(--f-mano); font-size: 1.55rem; line-height: 2.2rem; color: var(--tinta);
+  background: repeating-linear-gradient(transparent 0 calc(2.2rem - 1px), var(--pauta) calc(2.2rem - 1px) 2.2rem); background-attachment: local; }
+.pagina textarea::placeholder { color: rgba(93, 96, 128, .55); }
+.pagina textarea:focus-visible { box-shadow: 0 0 0 2px rgba(196, 111, 94, .35); border-radius: 2px; }
+.privado { margin: .7rem 0 0; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .06em; line-height: 1.6; color: var(--tinta-2); }
+.borrar { font: inherit; color: var(--terra); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta);
+  background: var(--papel-2); border: 1px solid var(--tenue); border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { border-color: var(--tinta); }
+.dias button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--terra); outline-offset: 2px; }
+.cuidado { max-width: 34rem; margin: 0; text-align: center; font-style: italic; font-size: 1.02rem; color: var(--tinta-2); text-wrap: balance; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
+.copiar { padding: .3rem .7rem; font-size: .62rem; }

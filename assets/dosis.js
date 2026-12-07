@@ -60,7 +60,11 @@
     $("[data-titulo]").textContent = d.titulo;
     lista($("[data-texto]"), d.texto, "p");
     var fu = $("[data-fuentes]");
-    if (fu) lista(fu, d.fuentes, "li");
+    if (fu) {
+      lista(fu, d.fuentes, "li");
+      // Sin fuentes (p. ej. propuestas propias del diario), se oculta la sección
+      if (fu.parentNode.classList.contains("fuentes")) fu.parentNode.hidden = !(d.fuentes && d.fuentes.length);
+    }
 
     // Campos opcionales de las temáticas de recetas (no afectan a las demás)
     var ing = $("[data-ingredientes]");
