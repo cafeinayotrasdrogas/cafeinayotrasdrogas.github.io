@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Optimismo · cafeína y otras drogas</title>
+<meta name="description" content="Cada día, un dato real de cómo el mundo va a mejor, con sus fuentes y sus matices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="franja gutter">
+  <a class="marca" href="../">cafeína <b>y otras drogas</b></a>
+  <span class="sello">Web de muestra</span>
+</header>
+
+<main class="escena gutter">
+  <div class="cabecera">
+    <svg class="sol" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="redondo"><circle cx="100" cy="100" r="96"/></clipPath></defs><g clip-path="url(#redondo)"><rect class="cielo" width="200" height="200"/><g class="rayos"><path d="M100 44 V24 M66 54 L56 38 M134 54 L144 38 M42 80 L25 72 M158 80 L175 72 M30 112 L12 110 M170 112 L188 110"/></g><circle class="disco" cx="100" cy="116" r="44"/><path class="colina c1" d="M0 200 V128 C 30 120, 52 138, 84 126 S 136 108, 164 110 S 192 98, 200 94 V200 Z"/><path class="colina c2" d="M0 200 V150 C 40 142, 72 154, 112 142 S 172 134, 200 126 V200 Z"/><path class="linea" d="M18 146 L52 134 L82 138 L116 116 L144 118 L178 90"/><circle class="punto" cx="178" cy="90" r="4"/></g><circle class="aro" cx="100" cy="100" r="96"/></svg>
+    <p class="dosis-de">Tu dosis diaria de</p>
+    <h1 class="tema">optimismo</h1>
+    <div class="trazo" aria-hidden="true"></div>
+  </div>
+
+  <article class="dato" data-dato aria-live="polite">
+    <div class="meta"><time data-fecha></time><span data-numero></span></div>
+    <p class="cultura" data-cultura></p>
+    <h2 data-titulo>Cargando la dosis de hoy…</h2>
+    <div class="texto" data-texto></div>
+    <aside class="nota" data-nota hidden><strong>Matiz</strong><span data-nota-texto></span></aside>
+    <section class="fuentes">
+      <h3>Fuentes</h3>
+      <ul data-fuentes></ul>
+    </section>
+    <p class="revision" data-revision hidden>Dato de muestra · pendiente de cotejo con la fuente original</p>
+  </article>
+
+  <nav class="dias" aria-label="Otros días">
+    <button type="button" id="ant" data-ant>‹ Día anterior</button>
+    <button type="button" id="hoy" data-hoy>Hoy</button>
+    <button type="button" id="sig" data-sig>Día siguiente ›</button>
+  </nav>
+</main>
+
+
+<footer class="franja pie gutter">
+  <p>¿Quieres esta taza? <span class="correo" data-correo>cafeinayotrasdrogas@gmail.com</span>
+    <button type="button" class="copiar" id="copiar" data-copiar>Copiar</button></p>
+  <a href="../">Ver la colección</a>
+</footer>
+
+<script src="datos.js"></script>
+<script src="../assets/dosis.js"></script>
+</body>
+</html>

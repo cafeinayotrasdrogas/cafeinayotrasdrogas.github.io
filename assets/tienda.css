@@ -187,3 +187,7 @@ form { display: grid; gap: 1rem; }
 .tema.activa-veggie .estado.vivo { color: #6f8a55; }
 .tema.activa-veggie:hover, .tema.activa-veggie:focus-visible { background: #fdf8f0; }
 .mini-veggie { border-color: #dccbb3; }
+.tema.activa-optimismo { background: #f8efdf; color: #3a2e2a; box-shadow: inset 0 0 0 1px #e3cfb3; }
+.tema.activa-optimismo .estado.vivo { color: #e2704f; }
+.tema.activa-optimismo:hover, .tema.activa-optimismo:focus-visible { background: #fdf8ef; }
+.mini-optimismo { border-color: #e3cfb3; }
