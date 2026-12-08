@@ -1,5 +1,5 @@
 /*
-  Datos de la temática Gatos («Tu dosis diaria de gato»): comportamiento y biología
+  Datos de la temática Gatos («Tu dato diario para comprender mejor a tu peludo»): comportamiento y biología
   del gato doméstico, para entender mejor al que vive contigo.
   - "inicio": día en que se muestra la dosis 1. Cada día avanza una y,
     al acabar la lista, vuelve a empezar.
