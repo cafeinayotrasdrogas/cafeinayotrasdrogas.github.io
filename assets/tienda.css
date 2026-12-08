@@ -155,9 +155,22 @@ form { display: grid; gap: 1rem; }
 .tema.activa-meteorologia { --bg: #173055; --tx: #f3ead6; --ac: #f39367; }
 .tema.activa-microbiologia { --bg: #5f5c37; --tx: #f7f1d6; --ac: #ecdf98; }
 .tema.activa-estudios { --bg: #dcc39c; --tx: #3a2a22; --ac: #8f3424; }
+.tema.activa-curiosidad { --bg: #b5561f; --tx: #fdf4e6; --ac: #ffe2a6; }
 .tema.activa-horoscopo { --bg: radial-gradient(ellipse at 30% 0%, #3d2556 0%, #24162f 70%); --tx: #f1e6cf; --ac: #e2be78; }
 /* Tarjeta a todo lo ancho (cierra la rejilla sin dejar huérfanas): miniatura a la izquierda */
 .rejilla li.ancha { grid-column: 1 / -1; }
 @media (min-width: 40rem) { .ancha .tema { grid-template-columns: minmax(0, 22rem) 1fr; column-gap: 1.4rem; align-content: center; }
   .ancha .mini { grid-row: 1 / span 2; margin-bottom: 0; } .ancha .nombre { align-self: end; font-size: 1.25rem; } .ancha .estado { align-self: start; } }
 .galeria .principal.diseno img { aspect-ratio: auto; }
+/* Tarjeta doble (span 2) para cerrar la rejilla: con 17 normales + 1 ancha no quedan huecos.
+   2-3 columnas: la doble completa la última fila y la ancha va debajo; 4 columnas: doble + ancha (también doble) comparten fila. */
+.rejilla { container-type: inline-size; }
+@container (min-width: 29.625rem) {
+  .rejilla li.media { grid-column: span 2; }
+  .media .tema { grid-template-columns: minmax(0, 14rem) 1fr; column-gap: 1.2rem; align-content: center; }
+  .media .mini { grid-row: 1 / span 2; margin-bottom: 0; } .media .nombre { align-self: end; font-size: 1.2rem; } .media .estado { align-self: start; }
+}
+@container (min-width: 59.875rem) {
+  .rejilla li.ancha { grid-column: span 2; }
+  .ancha .tema { grid-template-columns: minmax(0, 14rem) 1fr; column-gap: 1.2rem; }
+}
