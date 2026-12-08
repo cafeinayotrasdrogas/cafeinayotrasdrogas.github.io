@@ -1,0 +1,81 @@
+/* Gatos y Perros · ilustración plana de mediados de siglo: papel crema, verde petróleo, teja y mostaza,
+   con una huella como adorno y el animal de la taza en un medallón. (Mismo archivo en /gatos y /perros.) */
+:root {
+  --papel: #f6f1e4; --papel-2: #fdfaf2; --tinta: #1a3d43; --tinta-2: #5b6b69; --tenue: #e3d8bf;
+  --teja: #b65a34; --mostaza: #d69e3a; --mostaza-2: #f1d9a4;
+  --f-texto: "Jost", "Helvetica Neue", sans-serif;
+  --f-titulo: "Young Serif", "Georgia", serif;
+  --f-rotulo: "Jost", "Helvetica Neue", sans-serif;
+  --huella: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23d69e3a'%3E%3Cellipse cx='20' cy='27' rx='9' ry='7.5'/%3E%3Cellipse cx='9.5' cy='17' rx='3.3' ry='4.3'/%3E%3Cellipse cx='16' cy='10.5' rx='3.3' ry='4.3'/%3E%3Cellipse cx='24' cy='10.5' rx='3.3' ry='4.3'/%3E%3Cellipse cx='30.5' cy='17' rx='3.3' ry='4.3'/%3E%3C/g%3E%3C/svg%3E");
+  --huella-teja: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23b65a34'%3E%3Cellipse cx='20' cy='27' rx='9' ry='7.5'/%3E%3Cellipse cx='9.5' cy='17' rx='3.3' ry='4.3'/%3E%3Cellipse cx='16' cy='10.5' rx='3.3' ry='4.3'/%3E%3Cellipse cx='24' cy='10.5' rx='3.3' ry='4.3'/%3E%3Cellipse cx='30.5' cy='17' rx='3.3' ry='4.3'/%3E%3C/g%3E%3C/svg%3E");
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    linear-gradient(180deg, transparent calc(100% - 10px), var(--teja) calc(100% - 10px)) no-repeat,
+    radial-gradient(ellipse at 0% 100%, rgba(214, 158, 58, .20), transparent 40%),
+    radial-gradient(ellipse at 100% 0%, rgba(182, 90, 52, .12), transparent 38%),
+    var(--papel);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.12rem; line-height: 1.65;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--teja); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); padding: .15rem .55rem; letter-spacing: .18em; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3.5rem; }
+.cabecera { display: grid; justify-items: center; gap: .3rem; text-align: center; }
+.medallon { width: min(168px, 44vw); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; margin-bottom: .8rem;
+  border: 3px solid var(--papel-2); box-shadow: 0 0 0 2px var(--mostaza), 0 14px 30px -18px rgba(26, 61, 67, .6); }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-weight: 500; font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--teja); }
+.tema { margin: 0; font-family: var(--f-titulo); font-weight: 400; color: var(--tinta); font-size: clamp(2.8rem, 11vw, 4.2rem); line-height: 1; }
+.trazo { position: relative; width: 7rem; height: 3px; margin-top: 1rem; background: linear-gradient(90deg, var(--mostaza) 0 38%, transparent 38% 62%, var(--mostaza) 62%); border-radius: 2px; }
+.trazo::after { content: ""; position: absolute; left: 50%; top: 50%; width: 1.1rem; height: 1.1rem; transform: translate(-50%, -55%);
+  background: var(--huella-teja) center / contain no-repeat; }
+
+.dato { position: relative; width: 100%; max-width: 40rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem; background: var(--papel-2);
+  border: 1px solid var(--tenue); border-radius: 18px; box-shadow: 6px 6px 0 var(--mostaza-2), 0 18px 36px -26px rgba(26, 61, 67, .5); }
+.dato::before { content: ""; position: absolute; right: 1rem; top: .8rem; width: 2.4rem; height: 2.4rem; background: var(--huella) center / contain no-repeat;
+  opacity: .45; transform: rotate(14deg); pointer-events: none; }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-right: 2.4rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--teja); }
+.cultura { margin: 1.2rem 0 .2rem; font-family: var(--f-rotulo); font-weight: 500; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: #a8741c; }
+.dato h2 { margin: .2rem 0 .8rem; font-family: var(--f-titulo); font-weight: 400; font-size: clamp(1.55rem, 5.4vw, 2rem); line-height: 1.18; text-wrap: balance; }
+.texto p { margin: 0 0 .9rem; }
+.nota { display: grid; gap: .2rem; margin: 1rem 0; padding: .8rem 1rem; border-left: 3px solid var(--teja); border-radius: 0 10px 10px 0; background: rgba(214, 158, 58, .13); font-size: 1.02rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 500; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--teja); }
+.nota[hidden] { display: none; }
+.fuentes { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes h3 { margin: 0 0 .4rem; font-family: var(--f-rotulo); font-weight: 500; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: .95rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.fuentes li::marker { color: var(--mostaza); }
+.fuentes a { color: var(--teja); text-underline-offset: 2px; }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+.aviso-vet { max-width: 40rem; margin: 0; text-align: center; font-size: .9rem; color: var(--tinta-2); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-weight: 500; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--papel-2);
+  background: var(--tinta); border: 1px solid var(--tinta); border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { background: var(--teja); border-color: var(--teja); }
+.dias button:disabled { opacity: .35; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--teja); outline-offset: 2px; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; padding-bottom: 1.4rem; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
+.copiar { padding: .3rem .6rem; font-size: .62rem; }
