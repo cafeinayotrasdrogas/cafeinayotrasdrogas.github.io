@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Horóscopo de Capricornio · cafeína y otras drogas</title>
+<meta name="description" content="Tu horóscopo del día, Capricornio: un consejo de broma para hoy y un dato real del cielo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="franja gutter">
+  <a class="marca" href="../../">cafeína <b>y otras drogas</b></a>
+  <span class="sello">Web de muestra</span>
+</header>
+
+<main class="escena gutter">
+  <div class="cabecera">
+    <div class="medallon" aria-hidden="true"><img src="medallon.jpg" alt="" width="360" height="360"></div>
+    <h1 class="titulo"><span class="dosis-de">Tu</span> <span class="tema">horóscopo</span> <span class="dosis-de">del día</span></h1>
+    <div class="filete" aria-hidden="true"><span>✦</span></div>
+    <p class="signo"><span class="glifo" aria-hidden="true">♑&#xFE0E;</span> Capricornio <span class="fechas">22 dic – 19 ene</span></p>
+  </div>
+
+  <article class="dato" data-dato aria-live="polite">
+    <div class="meta"><time data-fecha></time><span data-numero></span></div>
+    <p class="cultura" data-cultura></p>
+    <h2 data-titulo>Consultando a los astros…</h2>
+    <div class="texto" data-texto></div>
+    <aside class="nota" data-nota hidden><strong>Fuera de bromas</strong><span data-nota-texto></span></aside>
+    <section class="fuentes" hidden>
+      <h3>Fuentes</h3>
+      <ul data-fuentes></ul>
+    </section>
+    <p class="luna" data-luna hidden></p>
+  </article>
+
+  <nav class="dias" aria-label="Otros días">
+    <button type="button" id="ant" data-ant>‹ Día anterior</button>
+    <button type="button" id="hoy" data-hoy>Hoy</button>
+    <button type="button" id="sig" data-sig>Día siguiente ›</button>
+  </nav>
+
+  <p class="aviso">Horóscopo de broma, escrito con cariño: los astros no saben nada de ti. Lo que va en «Fuera de bromas», en cambio, es verdad.</p>
+</main>
+
+<footer class="franja pie gutter">
+  <p>¿Quieres esta taza? <span class="correo" data-correo>cafeinayotrasdrogas@gmail.com</span>
+    <button type="button" class="copiar" id="copiar" data-copiar>Copiar</button></p>
+  <a href="../../tazas/horoscopo-capricornio/">Ver la taza</a>
+</footer>
+
+<script src="datos.js"></script>
+<script src="../../assets/dosis.js"></script>
+<script>
+/* La Luna del día mostrado: cálculo aproximado (puede desviarse medio día en los cambios de fase).
+   Referencia: luna nueva del 6 de enero de 2000, 18:14 UTC; mes sinódico medio 29,530589 días. */
+(function () {
+  var el = document.querySelector("[data-luna]"); if (!el) return;
+  var t = document.querySelector("[data-fecha]");
+  function pinta() {
+    var iso = t.getAttribute("datetime"); if (!iso) return;
+    var d = new Date(iso + "T12:00:00Z");
+    var dias = (d.getTime() - Date.UTC(2000, 0, 6, 18, 14)) / 86400000;
+    var edad = ((dias % 29.530589) + 29.530589) % 29.530589;
+    var ilum = Math.round((1 - Math.cos(2 * Math.PI * edad / 29.530589)) / 2 * 100);
+    var fases = [[1.0, "luna nueva"], [6.4, "luna creciente"], [8.4, "cuarto creciente"], [13.8, "gibosa creciente"],
+                 [15.8, "luna llena"], [21.1, "gibosa menguante"], [23.1, "cuarto menguante"], [28.5, "luna menguante"], [99, "luna nueva"]];
+    var nombre = fases.filter(function (f) { return edad < f[0]; })[0][1];
+    el.textContent = "Luna del día: " + nombre + ", iluminada en torno al " + ilum + " % (cálculo aproximado).";
+    el.hidden = false;
+  }
+  new MutationObserver(pinta).observe(t, { attributes: true, attributeFilter: ["datetime"] });
+  pinta();
+})();
+</script>
+</body>
+</html>
