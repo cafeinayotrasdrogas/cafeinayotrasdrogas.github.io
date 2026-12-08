@@ -168,4 +168,5 @@ form { display: grid; gap: 1rem; }
 .tema.activa-pajaros { --bg: #b9cfe4; --tx: #2c2622; --ac: #a52a24; }
 .tema.activa-horoscopo { --bg: radial-gradient(ellipse at 30% 0%, #3d2556 0%, #24162f 70%); --tx: #f1e6cf; --ac: #e2be78; }
 .tema.activa-profundidades { --bg: radial-gradient(ellipse at 70% 0%, #164a63 0%, #071a2c 72%); --tx: #e3f4ef; --ac: #7fd6cd; }
+.tema.activa-mesa { --bg: #f2b63a; --tx: #1e4d37; --ac: #b8402a; }
 .galeria .principal.diseno img { aspect-ratio: auto; }

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Una pregunta para la mesa · cafeína y otras drogas</title>
+<meta name="description" content="Cada día, una pregunta para compartir en la sobremesa o el desayuno con amigos o familia: divertida, nostálgica o profunda, con una ronda extra para alargar la charla.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400;1,9..144,500&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="franja gutter">
+  <a class="marca" href="../">cafeína <b>y otras drogas</b></a>
+  <span class="sello">Web de muestra</span>
+</header>
+
+<main class="escena gutter">
+  <div class="cabecera">
+    <div class="medallon" aria-hidden="true"><img src="medallon.jpg" alt="" width="420" height="420"></div>
+    <h1 class="tema">Una pregunta<br>para la mesa</h1>
+    <div class="hojas" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="dosis-de">Tu dosis diaria de conversación</p>
+  </div>
+
+  <article class="dato" data-dato aria-live="polite">
+    <div class="meta"><time data-fecha></time><span data-numero></span></div>
+    <p class="cultura" data-cultura></p>
+    <h2 data-titulo>Sirviendo la pregunta de hoy…</h2>
+    <div class="texto" data-texto></div>
+    <aside class="nota" data-nota hidden><strong>Nota</strong><span data-nota-texto></span></aside>
+    <section class="fuentes">
+      <h3>De dónde sale</h3>
+      <ul data-fuentes></ul>
+    </section>
+  </article>
+
+  <section class="reglas" aria-labelledby="t-reglas">
+    <h3 id="t-reglas">Cómo se juega</h3>
+    <ol>
+      <li>Quien tenga la taza lee la pregunta en voz alta y contesta el último.</li>
+      <li>Nadie está obligado: se puede pasar y volver luego.</li>
+      <li>Si la charla se apaga, la ronda extra la enciende otra vez.</li>
+    </ol>
+  </section>
+
+  <nav class="dias" aria-label="Otros días">
+    <button type="button" id="ant" data-ant>‹ Día anterior</button>
+    <button type="button" id="hoy" data-hoy>Hoy</button>
+    <button type="button" id="sig" data-sig>Día siguiente ›</button>
+  </nav>
+</main>
+
+<footer class="franja pie gutter">
+  <p>¿Quieres esta taza? <span class="correo" data-correo>cafeinayotrasdrogas@gmail.com</span>
+    <button type="button" class="copiar" id="copiar" data-copiar>Copiar</button></p>
+  <a href="../">Ver la colección</a>
+</footer>
+
+<script src="datos.js"></script>
+<script src="../assets/dosis.js"></script>
+</body>
+</html>
