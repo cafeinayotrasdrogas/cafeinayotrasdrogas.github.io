@@ -1,0 +1,75 @@
+/* Humor · dibujo a lápiz sobre papel crema con un único acento rojo (el jersey y la taza
+   de la ilustración). Tinta grafito, mucho aire y el punto final en rojo. */
+:root {
+  --papel: #f6f2e7; --papel-2: #fcfaf4; --tinta: #241f1b; --tinta-2: #6b6359; --tenue: #ddd4c3;
+  --rojo: #b2543c; --rojo-osc: #93412d;
+  --f-titulo: "Instrument Serif", "Georgia", serif;
+  --f-texto: "Source Serif 4", "Georgia", serif;
+  --f-rotulo: "Archivo", "Helvetica Neue", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    repeating-linear-gradient(118deg, transparent 0 9px, rgba(36, 31, 27, .018) 9px 10px),
+    radial-gradient(rgba(36, 31, 27, .04) 1px, transparent 1.2px) 0 0 / 6px 6px,
+    var(--papel);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.12rem; line-height: 1.62;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--rojo); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); padding: .15rem .55rem; letter-spacing: .18em; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3rem; }
+.cabecera { display: grid; justify-items: center; gap: .2rem; text-align: center; }
+.medallon { width: min(180px, 48vw); aspect-ratio: 1; border-radius: 50%; overflow: hidden; margin-bottom: .9rem;
+  border: 1px solid var(--tenue); box-shadow: 0 0 0 6px var(--papel-2), 0 0 0 7px var(--tenue); }
+.medallon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tema { margin: 0; font-family: var(--f-titulo); font-style: italic; font-weight: 400; font-size: clamp(2.6rem, 11vw, 4.2rem); line-height: 1; letter-spacing: -.01em; }
+.tema .punto { color: var(--rojo); }
+.raya { width: 3.2rem; height: 2px; margin: 1rem 0 .7rem; background: var(--rojo); }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-weight: 500; font-size: .8rem; letter-spacing: .3em; text-transform: uppercase; color: var(--rojo); }
+
+.dato { position: relative; width: 100%; max-width: 40rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem; background: var(--papel-2);
+  border: 1px solid var(--tenue); border-radius: 4px; box-shadow: 0 1px 0 var(--tenue), 0 20px 34px -26px rgba(36, 31, 27, .45); }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--rojo); }
+.cultura { margin: 1.3rem 0 .3rem; font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo-osc); }
+.dato h2 { position: relative; margin: .3rem 0 1rem; padding-left: 1.6rem; font-family: var(--f-titulo); font-weight: 400; font-size: clamp(1.7rem, 6vw, 2.25rem); line-height: 1.15; text-wrap: balance; }
+.dato h2::before { content: "“"; position: absolute; left: -.1rem; top: -.2rem; font-size: 3.2rem; line-height: 1; color: var(--rojo); }
+.texto p { margin: 0 0 .9rem; }
+.nota { display: grid; gap: .2rem; margin: 1rem 0; padding: .8rem 1rem; border-left: 2px solid var(--rojo); background: rgba(178, 84, 60, .06); font-size: 1rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 500; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rojo-osc); }
+.fuentes { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes h3 { margin: 0 0 .4rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: .95rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.fuentes li::marker { color: var(--rojo); }
+.fuentes a { color: var(--rojo-osc); }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta);
+  background: var(--papel-2); border: 1px solid var(--tenue); border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { border-color: var(--tinta); }
+.dias button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; text-transform: none; letter-spacing: .04em; font-size: .9rem; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { color: var(--tinta); }

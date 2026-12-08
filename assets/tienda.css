@@ -113,6 +113,15 @@ form { display: grid; gap: 1rem; }
 
 /* Datos (rejilla de temáticas) */
 .rejilla { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr)); gap: 10px; }
+/* Si la última fila queda incompleta, se centra (mismas columnas que la rejilla: 2 desde 474 px, 3 desde 716, 4 desde 958) */
+@supports (container-type: inline-size) {
+  main:has(> .rejilla) { container-type: inline-size; }
+  .rejilla { display: flex; flex-wrap: wrap; justify-content: center; }
+  .rejilla li { flex: 0 0 100%; }
+  @container (min-width: 474px) { .rejilla li { flex-basis: calc((100% - 10px) / 2); } }
+  @container (min-width: 716px) { .rejilla li { flex-basis: calc((100% - 20px) / 3); } }
+  @container (min-width: 958px) { .rejilla li { flex-basis: calc((100% - 30px) / 4); } }
+}
 .rejilla li { display: flex; min-width: 0; border: 1px solid var(--linea); }
 .tema { flex: 1; display: grid; gap: .25rem; align-content: start; padding: 1.1rem 1.1rem 1.2rem; background: var(--papel-2); color: inherit; text-decoration: none; }
 .mini { position: relative; display: block; aspect-ratio: 2 / 1; max-width: 100%; margin-bottom: .7rem; overflow: hidden;
@@ -155,4 +164,5 @@ form { display: grid; gap: 1rem; }
 .tema.activa-meteorologia { --bg: #173055; --tx: #f3ead6; --ac: #f39367; }
 .tema.activa-microbiologia { --bg: #5f5c37; --tx: #f7f1d6; --ac: #ecdf98; }
 .tema.activa-estudios { --bg: #dcc39c; --tx: #3a2a22; --ac: #8f3424; }
+.tema.activa-humor { --bg: #36332f; --tx: #f4efe5; --ac: #e8846a; }
 .galeria .principal.diseno img { aspect-ratio: auto; }
