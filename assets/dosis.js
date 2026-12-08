@@ -53,6 +53,7 @@
 
   function pintar() {
     var i = indice(actual), d = D.datos[i];
+    $("[data-fecha]").setAttribute("datetime", new Date(actual * DIA).toISOString().slice(0, 10));
     $("[data-fecha]").textContent = fecha.format(new Date(actual * DIA));
     $("[data-numero]").textContent = "Dosis " + (i + 1) + " de " + N;
     var cultura = $("[data-cultura]");
