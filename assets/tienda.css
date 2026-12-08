@@ -113,7 +113,7 @@ form { display: grid; gap: 1rem; }
 
 /* Datos (rejilla de temáticas) */
 /* Todas las tarjetas del mismo tamaño (4 por fila en ordenador, 2 en tableta, 1 en móvil).
-   La última fila, si no se completa, va centrada: así nunca hay que agrandar tarjetas para tapar huecos. */
+   La última fila, si no se completa, va centrada: nunca agrandar tarjetas para tapar huecos. */
 .rejilla { list-style: none; margin: 0 0 3rem; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .rejilla li { display: flex; min-width: 0; border: 1px solid var(--linea); flex: 0 0 100%; }
 @media (min-width: 31rem) { .rejilla li { flex-basis: calc((100% - 10px) / 2); } }
@@ -165,5 +165,7 @@ form { display: grid; gap: 1rem; }
 .activa-peludos .estado a { color: inherit; text-decoration: none; margin-right: 1.4rem; white-space: nowrap; }
 .activa-peludos .estado a:hover, .activa-peludos .estado a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .tema.activa-wanderlust { --bg: #1f4a40; --tx: #f3ecd9; --ac: #f2936b; }
+.tema.activa-pajaros { --bg: #b9cfe4; --tx: #2c2622; --ac: #a52a24; }
 .tema.activa-horoscopo { --bg: radial-gradient(ellipse at 30% 0%, #3d2556 0%, #24162f 70%); --tx: #f1e6cf; --ac: #e2be78; }
+.tema.activa-profundidades { --bg: radial-gradient(ellipse at 70% 0%, #164a63 0%, #071a2c 72%); --tx: #e3f4ef; --ac: #7fd6cd; }
 .galeria .principal.diseno img { aspect-ratio: auto; }
