@@ -162,12 +162,13 @@ form { display: grid; gap: 1rem; }
 .activa-peludos .estado a:hover, .activa-peludos .estado a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .tema.activa-wanderlust { --bg: #1f4a40; --tx: #f3ecd9; --ac: #f2936b; }
 .tema.activa-horoscopo { --bg: radial-gradient(ellipse at 30% 0%, #3d2556 0%, #24162f 70%); --tx: #f1e6cf; --ac: #e2be78; }
+.tema.activa-profundidades { --bg: radial-gradient(ellipse at 70% 0%, #164a63 0%, #071a2c 72%); --tx: #e3f4ef; --ac: #7fd6cd; }
 /* Tarjeta a todo lo ancho (cierra la rejilla sin dejar huérfanas): miniatura a la izquierda */
 .rejilla li.ancha { grid-column: 1 / -1; }
 @media (min-width: 40rem) { .ancha .tema { grid-template-columns: minmax(0, 22rem) 1fr; column-gap: 1.4rem; align-content: center; }
   .ancha .mini { grid-row: 1 / span 2; margin-bottom: 0; } .ancha .nombre { align-self: end; font-size: 1.25rem; } .ancha .estado { align-self: start; } }
 .galeria .principal.diseno img { aspect-ratio: auto; }
-/* Cierre de la rejilla sin huecos: 16 normales + 2 dobles (.media: Humor y Curiosidad) + 3 anchas (Peludos, Wanderlust y Horóscopo).
+/* Cierre de la rejilla sin huecos: 16 normales + 2 dobles (.media: Humor y Curiosidad) + 4 anchas (Peludos, Wanderlust, Horóscopo y Profundidades).
    2 columnas: cada doble ocupa una fila. 3 columnas: la 1.ª doble va junto a la última normal y la 2.ª ocupa toda la fila.
    4 columnas: las dos dobles comparten fila. Las anchas van debajo, cada una a todo lo ancho. */
 .rejilla { container-type: inline-size; }

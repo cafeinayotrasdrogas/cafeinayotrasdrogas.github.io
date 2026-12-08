@@ -1,0 +1,95 @@
+/* Misterios de las profundidades · fondo marino de noche: azul abisal, luz de medusa (cian y aguamarina)
+   y un crema cálido de las páginas viejas de expedición. El medallón es la medusa de la taza. */
+:root {
+  --abismo: #04101e; --abismo-2: #0a1d30; --panel: #0d2438; --tinta: #e3f4ef; --tinta-2: #9db9c0; --tenue: #1f3f55;
+  --cian: #7fd6cd; --agua: #3fa7b0; --lila: #a99be8; --crema: #f3ecda;
+  --f-texto: "Cormorant Garamond", "Georgia", serif;
+  --f-titulo: "Cormorant Garamond", "Georgia", serif;
+  --f-rotulo: "Jost", "Helvetica Neue", sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--abismo); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    radial-gradient(ellipse 70% 32% at 50% 0%, rgba(63, 167, 176, .22), transparent 70%),
+    radial-gradient(circle at 12% 30%, rgba(127, 214, 205, .10), transparent 18%),
+    radial-gradient(circle at 88% 62%, rgba(169, 155, 232, .10), transparent 20%),
+    radial-gradient(ellipse 60% 24% at 20% 100%, rgba(63, 167, 176, .14), transparent 70%),
+    linear-gradient(180deg, #0b2236 0%, var(--abismo) 55%, #020a14 100%);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.28rem; line-height: 1.55;
+}
+/* burbujas y partículas de luz, muy discretas */
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .55;
+  background:
+    radial-gradient(circle at 8% 22%, rgba(127, 214, 205, .7) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 18% 64%, rgba(127, 214, 205, .5) 0 1px, transparent 2px),
+    radial-gradient(circle at 92% 18%, rgba(169, 155, 232, .6) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 84% 78%, rgba(127, 214, 205, .55) 0 1px, transparent 2px),
+    radial-gradient(circle at 70% 40%, rgba(227, 244, 239, .35) 0 1px, transparent 2px),
+    radial-gradient(circle at 30% 88%, rgba(169, 155, 232, .45) 0 1px, transparent 2px); }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { position: relative; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--cian); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); padding: .15rem .55rem; letter-spacing: .18em; }
+
+.escena { position: relative; flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3rem; }
+.cabecera { display: grid; justify-items: center; gap: .3rem; text-align: center; }
+.medallon { width: min(172px, 44vw); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; margin-bottom: .8rem;
+  border: 2px solid rgba(127, 214, 205, .55); box-shadow: 0 0 0 6px rgba(127, 214, 205, .07), 0 0 46px rgba(127, 214, 205, .32); }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--cian); }
+.tema { margin: 0 0 .1rem; font-family: var(--f-titulo); font-weight: 500; font-style: italic; color: var(--tinta); font-size: clamp(3rem, 12vw, 4.8rem); line-height: 1;
+  text-shadow: 0 0 22px rgba(127, 214, 205, .45); }
+.lema { margin: .5rem 0 0; font-style: italic; color: var(--tinta-2); font-size: 1.15rem; }
+.trazo { position: relative; width: 7rem; height: 2px; margin-top: .9rem; background: linear-gradient(90deg, var(--cian) 0 40%, transparent 40% 60%, var(--cian) 60%); opacity: .8; }
+.trazo::after { content: ""; position: absolute; left: 50%; top: 50%; width: .55rem; height: .55rem; border-radius: 50%; border: 2px solid var(--cian); transform: translate(-50%, -50%); }
+
+.dato { position: relative; width: 100%; max-width: 40rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem;
+  background: linear-gradient(180deg, rgba(16, 44, 66, .92), rgba(10, 29, 48, .94));
+  border: 1px solid rgba(127, 214, 205, .22); border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .3), 0 24px 50px -26px rgba(0, 0, 0, .9), 0 0 60px -30px rgba(127, 214, 205, .5); }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-right: 2rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--cian); }
+.cultura { margin: 1.2rem 0 .2rem; font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--lila); }
+.dato h2 { margin: .2rem 0 .8rem; font-family: var(--f-titulo); font-weight: 600; font-style: italic; font-size: clamp(1.8rem, 5.8vw, 2.35rem); line-height: 1.1; text-wrap: balance; color: #f2fbf8; }
+.texto p { margin: 0 0 .9rem; }
+
+.ficha { list-style: none; margin: 1.1rem 0; padding: 0; display: grid; gap: .5rem; }
+.ficha[hidden] { display: none; }
+.ficha li { display: grid; gap: .15rem; padding: .75rem 1rem; border-radius: 12px; background: rgba(127, 214, 205, .07); border: 1px solid rgba(127, 214, 205, .2); font-size: 1.12rem; }
+.ficha li span { font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--cian); }
+
+.nota { display: grid; gap: .2rem; margin: 1rem 0; padding: .8rem 1rem; border-left: 2px solid var(--lila); background: rgba(169, 155, 232, .08); font-size: 1.12rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 500; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--lila); }
+.nota[hidden] { display: none; }
+.fuentes { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes h3 { margin: 0 0 .4rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: 1.06rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.fuentes li::marker { color: var(--cian); }
+.fuentes a { color: var(--cian); text-underline-offset: 2px; }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta);
+  background: rgba(13, 36, 56, .9); border: 1px solid var(--tenue); border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { border-color: var(--cian); color: var(--cian); }
+.dias button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--cian); outline-offset: 2px; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
+.copiar { padding: .3rem .6rem; font-size: .62rem; }
