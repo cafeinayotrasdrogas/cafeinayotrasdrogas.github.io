@@ -155,3 +155,4 @@ form { display: grid; gap: 1rem; }
 .tema.activa-meteorologia { --bg: #173055; --tx: #f3ead6; --ac: #f39367; }
 .tema.activa-microbiologia { --bg: #5f5c37; --tx: #f7f1d6; --ac: #ecdf98; }
 .tema.activa-estudios { --bg: #dcc39c; --tx: #3a2a22; --ac: #8f3424; }
+.galeria .principal.diseno img { aspect-ratio: auto; }

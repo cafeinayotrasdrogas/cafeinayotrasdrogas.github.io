@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Josefin+Sans:wght@300;400&display=swap">
-<link rel="stylesheet" href="/assets/tienda.css?v=4">
+<link rel="stylesheet" href="/assets/tienda.css?v=5">
 </head>
 <body>
 <div class="gutter">
@@ -23,7 +23,8 @@
   <div class="galeria">
     <figure class="principal"><img src="/tazas/mitologia/foto.jpg" alt="Foto de ambiente (imagen generada; la taza real puede variar)" width="1200" height="1000"></figure>
     <p class="pie-foto">Foto de ambiente (imagen generada; la taza real puede variar)</p>
-    <ul class="miniaturas" style="grid-template-columns:repeat(2,1fr)"><li><button type="button" aria-pressed="true" data-src="/tazas/mitologia/foto.jpg" data-alt="Foto de ambiente (imagen generada; la taza real puede variar)"><img src="/tazas/mitologia/foto.jpg" alt="" loading="lazy"></button></li><li><button type="button" aria-pressed="false" data-src="/tazas/mitologia/diseno.jpg" data-alt="Diseño completo, desplegado"><img src="/tazas/mitologia/diseno.jpg" alt="" loading="lazy"></button></li></ul>
+    <figure class="principal diseno"><img src="/tazas/mitologia/diseno.jpg" alt="Diseño completo, desplegado" loading="lazy"></figure>
+    <p class="pie-foto">Diseño completo de la taza, desplegado</p>
   </div>
   <div>
     <p class="rotulo">Art déco negro y oro</p>
@@ -53,16 +54,5 @@
 </footer>
 </div>
 </div>
-<script>
-document.querySelectorAll(".galeria").forEach(function (g) {
-  var img = g.querySelector(".principal img"), pie = g.querySelector(".pie-foto");
-  g.querySelectorAll("button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      img.src = b.dataset.src; img.alt = b.dataset.alt; pie.textContent = b.dataset.alt;
-      g.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
-    });
-  });
-});
-</script>
 </body>
 </html>
