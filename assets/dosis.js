@@ -75,7 +75,7 @@
     var ficha = $("[data-ficha]");
     if (ficha) {
       ficha.textContent = "";
-      [["Raciones", d.raciones], ["Tiempo", d.tiempo], ["Dificultad", d.dificultad]].forEach(function (c) {
+      (d.claves || [["Raciones", d.raciones], ["Tiempo", d.tiempo], ["Dificultad", d.dificultad]]).forEach(function (c) {
         if (!c[1]) return;
         var li = document.createElement("li"), b = document.createElement("span");
         b.textContent = c[0]; li.appendChild(b); li.appendChild(document.createTextNode(c[1]));
