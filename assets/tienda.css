@@ -156,7 +156,7 @@ form { display: grid; gap: 1rem; }
 .tema.activa-microbiologia { --bg: #5f5c37; --tx: #f7f1d6; --ac: #ecdf98; }
 .tema.activa-estudios { --bg: #dcc39c; --tx: #3a2a22; --ac: #8f3424; }
 .tema.activa-humor { --bg: #36332f; --tx: #f4efe5; --ac: #e8846a; }
-.tema.activa-curiosidad { --bg: #b5561f; --tx: #fdf4e6; --ac: #ffe2a6; }
+.tema.activa-curiosidad { --bg: #2f6b70; --tx: #fbf3df; --ac: #f0cf80; }
 .tema.activa-gatos { --bg: #d99f3b; --tx: #1a3d43; --ac: #7a2e12; }
 .tema.activa-perros { --bg: #1a3d43; --tx: #f6f1e4; --ac: #f0bd5c; }
 .tema.activa-horoscopo { --bg: radial-gradient(ellipse at 30% 0%, #3d2556 0%, #24162f 70%); --tx: #f1e6cf; --ac: #e2be78; }
