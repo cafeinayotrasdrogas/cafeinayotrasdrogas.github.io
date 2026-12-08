@@ -112,30 +112,12 @@ form { display: grid; gap: 1rem; }
 .correo { color: var(--tinta); word-break: break-all; }
 
 /* Datos (rejilla de temáticas) */
-.rejilla { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 10px; }
+.rejilla { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr)); gap: 10px; }
 .rejilla li { display: flex; min-width: 0; border: 1px solid var(--linea); }
 .tema { flex: 1; display: grid; gap: .25rem; align-content: start; padding: 1.1rem 1.1rem 1.2rem; background: var(--papel-2); color: inherit; text-decoration: none; }
-.tema.activa { background: #0d0c0a; color: #eee5d1; }
-.tema.activa:hover, .tema.activa:focus-visible { background: #17140e; }
-.tema.activa-astro { background: #0c1626; color: #e3edf3; }
-.tema.activa-astro:hover, .tema.activa-astro:focus-visible { background: #122036; }
-.mini-astro { background: #0c1626; border-color: #4f5d74; }
-.tema.activa-sesgos { background: #f7ecd4; color: #1d1d1b; box-shadow: inset 0 0 0 2px #1d1d1b; }
-.tema.activa-sesgos .estado.vivo { color: #d6342c; }
-.tema.activa-sesgos:hover, .tema.activa-sesgos:focus-visible { background: #fdf6e6; }
-.mini-sesgos { border-color: #1d1d1b; }
-.tema.activa-animales { background: #163e3c; color: #f7efdc; }
-.tema.activa-animales .estado.vivo { color: #d9b878; }
-.tema.activa-animales:hover, .tema.activa-animales:focus-visible { background: #1d4c49; }
-.mini-animales { border-color: #a07a3c; }
-.tema.activa-laguna { background: #fdfbf7; color: #1c2236; box-shadow: inset 0 0 0 1px #2b3a67; }
-.tema.activa-laguna .estado.vivo { color: #2b3a67; }
-.tema.activa-laguna:hover, .tema.activa-laguna:focus-visible { background: #f3f1ec; }
-.mini-laguna { border-color: #c9d0e0; }
 .mini { position: relative; display: block; aspect-ratio: 2 / 1; max-width: 100%; margin-bottom: .7rem; overflow: hidden;
   background: repeating-linear-gradient(135deg, transparent 0 7px, rgba(0,0,0,.035) 7px 8px), var(--papel); border: 1px solid var(--linea); }
 .mini img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
-.mini-mitologia { background: #0d0c0a; border-color: #6e5a34; }
 .tema .nombre { font-weight: 600; font-size: 1.08rem; line-height: 1.25; }
 .estado { margin-top: .5rem; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); }
 .estado.vivo { color: #c9a45c; }
@@ -148,50 +130,28 @@ form { display: grid; gap: 1rem; }
   font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); }
 .pie .correo { text-transform: none; letter-spacing: .04em; }
 .foto-portada img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
-.tema.activa-ciencia { background: #f3ecdf; color: #3a2c22; box-shadow: inset 0 0 0 1px #b9a892; }
-.tema.activa-ciencia .estado.vivo { color: #c8452f; }
-.tema.activa-ciencia:hover, .tema.activa-ciencia:focus-visible { background: #faf6ee; }
-.mini-ciencia { border-color: #b9a892; }
-.tema.activa-etimologia { background: #1a1816; color: #efe4cf; }
-.tema.activa-etimologia .estado.vivo { color: #d6b26c; }
-.tema.activa-etimologia:hover, .tema.activa-etimologia:focus-visible { background: #24211d; }
-.mini-etimologia { border-color: #5a4c36; }
 .galeria .principal img { aspect-ratio: 4 / 3; }
 .galeria button img { aspect-ratio: 4 / 3; }
 .taza img { aspect-ratio: 4 / 3; }
-.tema.activa-filosofia { background: #f3f1ee; color: #34312f; box-shadow: inset 0 0 0 1px #d9d4cf; }
-.tema.activa-filosofia .estado.vivo { color: #966c4e; }
-.tema.activa-filosofia:hover, .tema.activa-filosofia:focus-visible { background: #fbfaf8; }
-.mini-filosofia { border-color: #d9d4cf; }
-.tema.activa-microbiologia { background: #f6f1e2; color: #3e4224; box-shadow: inset 0 0 0 1px #ddd6b8; }
-.tema.activa-microbiologia .estado.vivo { color: #8a7230; }
-.tema.activa-microbiologia:hover, .tema.activa-microbiologia:focus-visible { background: #fcf9ef; }
-.mini-microbiologia { border-color: #ddd6b8; }
-.tema.activa-historia { background: #f3e6cc; color: #3e2414; box-shadow: inset 0 0 0 1px #dcc6a0; }
-.tema.activa-historia .estado.vivo { color: #9c6a3a; }
-.tema.activa-historia:hover, .tema.activa-historia:focus-visible { background: #faf2e1; }
-.mini-historia { border-color: #dcc6a0; }
-.tema.activa-meteorologia { background: #f6eedd; color: #182a58; box-shadow: inset 0 0 0 1px #d5d3cc; }
-.tema.activa-meteorologia .estado.vivo { color: #c44e2a; }
-.tema.activa-meteorologia:hover, .tema.activa-meteorologia:focus-visible { background: #fbf6ec; }
-.mini-meteorologia { border-color: #d5d3cc; }
-.tema.activa-metabolismo { background: #f7f0e2; color: #343240; box-shadow: inset 0 0 0 1px #dcd3c4; }
-.tema.activa-metabolismo .estado.vivo { color: #4f8f78; }
-.tema.activa-metabolismo:hover, .tema.activa-metabolismo:focus-visible { background: #fbf7ee; }
-.mini-metabolismo { border-color: #dcd3c4; }
-.tema.activa-estudios { background: #f6ecdb; color: #42302a; box-shadow: inset 0 0 0 1px #d8c6aa; }
-.tema.activa-estudios .estado.vivo { color: #b25f4a; }
-.tema.activa-estudios:hover, .tema.activa-estudios:focus-visible { background: #fbf5ea; }
-.mini-estudios { border-color: #d8c6aa; }
-.tema.activa-veggie { background: #f8efe2; color: #483428; box-shadow: inset 0 0 0 1px #dccbb3; }
-.tema.activa-veggie .estado.vivo { color: #6f8a55; }
-.tema.activa-veggie:hover, .tema.activa-veggie:focus-visible { background: #fdf8f0; }
-.mini-veggie { border-color: #dccbb3; }
-.tema.activa-diario { background: #f6ede4; color: #2e3452; box-shadow: inset 0 0 0 1px #dcc9bb; }
-.tema.activa-diario .estado.vivo { color: #c46f5e; }
-.tema.activa-diario:hover, .tema.activa-diario:focus-visible { background: #fdf8f2; }
-.mini-diario { border-color: #dcc9bb; }
-.tema.activa-optimismo { background: #f8efdf; color: #3a2e2a; box-shadow: inset 0 0 0 1px #e3cfb3; }
-.tema.activa-optimismo .estado.vivo { color: #e2704f; }
-.tema.activa-optimismo:hover, .tema.activa-optimismo:focus-visible { background: #fdf8ef; }
-.mini-optimismo { border-color: #e3cfb3; }
+
+/* Rejilla de temáticas: cada tarjeta toma un color de su ilustración (--bg fondo, --tx texto, --ac enlace) */
+.tema.activa { background: var(--bg, #0d0c0a); color: var(--tx, #eee5d1); transition: box-shadow .15s; }
+.tema.activa .estado.vivo { color: var(--ac, #c9a45c); }
+.tema.activa:hover, .tema.activa:focus-visible { box-shadow: inset 0 0 0 3px var(--ac, #c9a45c); }
+.tema.activa .mini { border-color: color-mix(in srgb, var(--tx, #eee5d1) 28%, transparent); background: transparent; }
+.tema.activa-astro { --bg: #0c1626; --tx: #e3edf3; --ac: #e0c57e; }
+.tema.activa-sesgos { --bg: #f0c33c; --tx: #1d1d1b; --ac: #8e1f18; }
+.tema.activa-mitologia { --bg: #0d0c0a; --tx: #eee5d1; --ac: #c9a45c; }
+.tema.activa-metabolismo { --bg: #cfe2d4; --tx: #2f2e3a; --ac: #2f6b55; }
+.tema.activa-animales { --bg: #163e3c; --tx: #f7efdc; --ac: #d9b878; }
+.tema.activa-historia { --bg: #4b2c19; --tx: #f5e6cb; --ac: #e0ad6e; }
+.tema.activa-optimismo { --bg: linear-gradient(140deg,#f6d3d8 0%,#f7e8c9 38%,#d3e8dc 70%,#d8dbf1 100%); --tx: #3a2e2a; --ac: #a8432b; }
+.tema.activa-laguna { --bg: #cdd5e8; --tx: #1c2442; --ac: #2b3a73; }
+.tema.activa-ciencia { --bg: #a33b28; --tx: #fcefe0; --ac: #ffd6a8; }
+.tema.activa-filosofia { --bg: #c9c2ba; --tx: #2b2826; --ac: #5a3a24; }
+.tema.activa-veggie { --bg: #42602d; --tx: #f7efdc; --ac: #ffbf95; }
+.tema.activa-etimologia { --bg: #1a1816; --tx: #efe4cf; --ac: #d6b26c; }
+.tema.activa-diario { --bg: #e9c6bb; --tx: #2a3050; --ac: #8a3326; }
+.tema.activa-meteorologia { --bg: #173055; --tx: #f3ead6; --ac: #f39367; }
+.tema.activa-microbiologia { --bg: #5f5c37; --tx: #f7f1d6; --ac: #ecdf98; }
+.tema.activa-estudios { --bg: #dcc39c; --tx: #3a2a22; --ac: #8f3424; }
