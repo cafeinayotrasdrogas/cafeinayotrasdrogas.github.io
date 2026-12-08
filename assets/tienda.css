@@ -173,3 +173,21 @@ form { display: grid; gap: 1rem; }
 .activa-profundidades { --bg: radial-gradient(ellipse at 70% 0%, #164a63 0%, #071a2c 72%); --tx: #e3f4ef; --ac: #7fd6cd; }
 .activa-mesa { --bg: #f2b63a; --tx: #1e4d37; --ac: #b8402a; }
 .galeria .principal.diseno img { aspect-ratio: auto; }
+/* Al pasar el ratón por una taza: mancha de acuarela de su color detrás de la tarjeta y la foto un poco más grande.
+   Solo con ratón (en móvil no hay hover y no estorba) y sin movimiento si la persona lo pide. */
+.tazas > li { position: relative; }
+.tazas .taza { position: relative; z-index: 1; }
+.tazas .taza img { transition: transform .45s cubic-bezier(.2,.7,.2,1), clip-path .45s cubic-bezier(.2,.7,.2,1); clip-path: inset(0); }
+@media (hover: hover) and (pointer: fine) {
+  .tazas > li::before { content: ""; position: absolute; inset: -19% -24%; z-index: 0; pointer-events: none;
+    background: var(--bg, var(--papel-2)); mix-blend-mode: multiply; opacity: 0; transform: scale(.8) rotate(calc(var(--giro, 0deg) - 10deg));
+    -webkit-mask: url(/assets/mancha-acuarela.png) center / 100% 100% no-repeat; mask: url(/assets/mancha-acuarela.png) center / 100% 100% no-repeat;
+    transition: opacity .35s ease, transform .55s cubic-bezier(.2,.7,.2,1); }
+  /* Sin z-index en el li (no crea contexto): así la mancha queda sobre las vecinas pero se mezcla con ellas (multiply) y bajo su propia tarjeta */
+  .tazas > li:hover::before, .tazas > li:focus-within::before { z-index: 2; }
+  .tazas > li:hover .taza, .tazas > li:focus-within .taza { z-index: 3; }
+  .tazas > li:hover::before, .tazas > li:focus-within::before { opacity: .42; transform: scale(1) rotate(var(--giro, 0deg)); }
+  .tazas > li:nth-child(4n+2) { --giro: 180deg; } .tazas > li:nth-child(4n+3) { --giro: 7deg; } .tazas > li:nth-child(4n) { --giro: 186deg; }
+  .tazas > li:hover .taza img, .tazas > li:focus-within .taza img { transform: scale(1.08); clip-path: inset(3.7%); }
+}
+@media (prefers-reduced-motion: reduce) { .tazas .taza img, .tazas > li::before { transition: none; } }
