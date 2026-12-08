@@ -1,0 +1,83 @@
+/* Wanderlust · acuarela oriental: papel de arroz, verde jade y tinta, filetes de oro y el rojo del sol y del torii.
+   El medallón es el torii con el sol de la taza; de fondo, un sol rojo difuso y brumas verdes. */
+:root {
+  --papel: #f5f0e3; --papel-2: #fcfaf3; --tinta: #1f423c; --tinta-2: #5f6f68; --tenue: #ddd5c0;
+  --jade: #3f7f6e; --agua: #8fb8ad; --oro: #b8964f; --sol: #d6482c; --torii: #b83a26;
+  --f-texto: "EB Garamond", "Georgia", serif;
+  --f-titulo: "EB Garamond", "Georgia", serif;
+  --f-rotulo: "Jost", "Helvetica Neue", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background:
+    radial-gradient(circle at 86% 9%, rgba(214, 72, 44, .16), transparent 9%),
+    radial-gradient(ellipse 60% 30% at 10% 100%, rgba(63, 127, 110, .16), transparent 70%),
+    radial-gradient(ellipse 50% 26% at 92% 98%, rgba(143, 184, 173, .22), transparent 70%),
+    radial-gradient(ellipse 70% 40% at 50% 0%, rgba(255, 255, 255, .6), transparent 70%),
+    var(--papel);
+  color: var(--tinta); font-family: var(--f-texto); font-size: 1.2rem; line-height: 1.6;
+}
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.franja { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; padding-block: .7rem;
+  font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-2); border-bottom: 1px solid var(--tenue); }
+.franja a { color: inherit; text-decoration: none; }
+.franja a:hover, .franja a:focus-visible { color: var(--sol); }
+.marca { color: var(--tinta); }
+.marca b { font-weight: 400; }
+.sello { border: 1px solid var(--tenue); padding: .15rem .55rem; letter-spacing: .18em; }
+
+.escena { flex: 1; display: grid; justify-items: center; gap: 2rem; padding-block: 2.5rem 3rem; }
+.cabecera { display: grid; justify-items: center; gap: .3rem; text-align: center; }
+.medallon { width: min(172px, 44vw); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; margin-bottom: .7rem;
+  border: 3px solid var(--papel-2); box-shadow: 0 0 0 1px var(--oro), 0 16px 32px -18px rgba(31, 66, 60, .6); }
+.dosis-de { margin: 0; font-family: var(--f-rotulo); font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--tinta-2); }
+.tema { margin: 0; font-family: var(--f-titulo); font-weight: 500; font-style: italic; color: var(--tinta); font-size: clamp(2.8rem, 11vw, 4.3rem); line-height: 1; }
+.lema { margin: .35rem 0 0; font-style: italic; color: var(--tinta-2); font-size: 1.1rem; }
+.trazo { position: relative; width: 6rem; height: 2px; margin-top: .9rem; background: linear-gradient(90deg, var(--oro) 0 42%, transparent 42% 58%, var(--oro) 58%); }
+.trazo::after { content: ""; position: absolute; left: 50%; top: 50%; width: .6rem; height: .6rem; border-radius: 50%; background: var(--sol); transform: translate(-50%, -50%); }
+
+.dato { position: relative; width: 100%; max-width: 40rem; padding: 1.8rem clamp(1.1rem, 5vw, 2.4rem) 2rem; background: var(--papel-2);
+  border: 1px solid var(--tenue); border-radius: 16px; box-shadow: 0 1px 0 var(--tenue), 0 18px 36px -24px rgba(31, 66, 60, .45); }
+.dato.entra > * { animation: entra .5s ease both; }
+.dato.entra > *:nth-child(2) { animation-delay: .05s; }
+.dato.entra > *:nth-child(3) { animation-delay: .1s; }
+.dato.entra > *:nth-child(4) { animation-delay: .15s; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dato.entra > * { animation: none; } }
+.meta { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-right: 2rem; font-family: var(--f-rotulo); font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-2); }
+.meta time::first-letter { text-transform: uppercase; }
+[data-numero] { color: var(--sol); }
+.cultura { margin: 1.2rem 0 .2rem; font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--jade); }
+.dato h2 { margin: .2rem 0 .8rem; font-family: var(--f-titulo); font-weight: 500; font-style: italic; font-size: clamp(1.7rem, 5.6vw, 2.2rem); line-height: 1.12; text-wrap: balance; }
+.texto p { margin: 0 0 .9rem; }
+
+.ficha { list-style: none; margin: 1.1rem 0; padding: 0; display: grid; gap: .5rem; }
+.ficha[hidden] { display: none; }
+.ficha li { display: grid; gap: .15rem; padding: .75rem 1rem; border-radius: 12px; background: rgba(63, 127, 110, .09); border: 1px solid rgba(63, 127, 110, .18); font-size: 1.06rem; }
+.ficha li span { font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .2em; text-transform: uppercase; color: var(--jade); }
+
+.nota { display: grid; gap: .2rem; margin: 1rem 0; padding: .8rem 1rem; border-left: 2px solid var(--oro); background: rgba(184, 150, 79, .08); font-size: 1.06rem; }
+.nota strong { font-family: var(--f-rotulo); font-weight: 500; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: #8a6a26; }
+.nota[hidden] { display: none; }
+.fuentes { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px dashed var(--tenue); }
+.fuentes h3 { margin: 0 0 .4rem; font-family: var(--f-rotulo); font-weight: 400; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--tinta-2); }
+.fuentes ul { margin: 0; padding-left: 1.1rem; font-size: 1rem; color: var(--tinta-2); overflow-wrap: anywhere; }
+.fuentes li::marker { color: var(--sol); }
+.fuentes a { color: var(--torii); text-underline-offset: 2px; }
+.revision { margin: 1rem 0 0; font-family: var(--f-rotulo); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-2); }
+
+.dias { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.dias button, .copiar { font-family: var(--f-rotulo); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta);
+  background: var(--papel-2); border: 1px solid var(--tenue); border-radius: 999px; padding: .6rem 1.1rem; cursor: pointer; }
+.dias button:hover:not(:disabled), .copiar:hover { border-color: var(--tinta); }
+.dias button:disabled { opacity: .4; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--sol); outline-offset: 2px; }
+
+.pie { border-top: 1px solid var(--tenue); border-bottom: 0; }
+.pie p { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.correo { text-transform: none; letter-spacing: .04em; color: var(--tinta); word-break: break-all; }
+.copiar { padding: .3rem .6rem; font-size: .62rem; }
