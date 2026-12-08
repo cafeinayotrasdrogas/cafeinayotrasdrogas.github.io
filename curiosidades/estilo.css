@@ -35,6 +35,7 @@ body {
 .medallon { width: min(168px, 44vw); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; margin-bottom: .7rem;
   border: 2px solid var(--papel-2); box-shadow: 0 0 0 1px var(--oro), 0 14px 30px -18px rgba(24, 52, 64, .55); }
 .dosis-de { margin: 0; font-family: var(--f-rotulo); font-size: .78rem; letter-spacing: .3em; text-transform: uppercase; color: var(--tinta-2); }
+.dosis-de.despues { margin-top: .75rem; }
 .tema { margin: 0; font-family: var(--f-titulo); font-weight: 600; font-style: italic; color: var(--tinta); font-size: clamp(2.6rem, 10vw, 4rem); line-height: 1; }
 .trazo { position: relative; width: 6rem; height: 2px; margin-top: .9rem; background: linear-gradient(90deg, var(--oro) 0 42%, transparent 42% 58%, var(--oro) 58%); }
 .trazo::after { content: ""; position: absolute; left: 50%; top: 50%; width: .55rem; height: .55rem; border-radius: 50%; background: var(--zorro); transform: translate(-50%, -50%); }
